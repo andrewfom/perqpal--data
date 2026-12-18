@@ -1,8 +1,7 @@
-
 {
-  "version": "1.0.7",
-  "minAppVersion": "1.0.0",
-  "lastUpdated": "2026-07-04",
+  "version": "1.5.0",
+  "minAppVersion": "1.9.2",
+  "lastUpdated": "2026-12-18",
   "cards": [
     {
       "id": "amex-platinum",
@@ -24,7 +23,8 @@
           "effectiveForRenewalsFrom": "2026-01-02"
         }
       ],
-      "link": "https://americanexpress.com/en-us/referral/platinum-card?ref=LENAF6w81&xl=cp19"
+      "link": "https://americanexpress.com/en-us/referral/platinum-card?ref=LENAF6w81&xl=cp19",
+      "referralLink": true
     },
     {
       "id": "amex-platinum-business",
@@ -55,7 +55,8 @@
       "issuer": "American Express",
       "color": "#DAC876",
       "annualFee": 325,
-      "link": "https://americanexpress.com/en-us/referral/gold-card?ref=YELENFzOv9&xl=cp15"
+      "link": "https://americanexpress.com/en-us/referral/gold-card?ref=YELENFzOv9&xl=cp15",
+      "referralLink": true
     },
     {
       "id": "amex-gold-business",
@@ -64,7 +65,8 @@
       "issuer": "American Express",
       "color": "#E5B9AD",
       "annualFee": 375,
-      "link": "https://americanexpress.com/en-us/referral/businessgold-card?ref=ANDREFVs3q&xl=cp01"
+      "link": "https://americanexpress.com/en-us/referral/businessgold-card?ref=ANDREFVs3q&xl=cp01",
+      "referralLink": true
     },
     {
       "id": "capital-one-venture-x",
@@ -73,7 +75,8 @@
       "issuer": "Capital One",
       "color": "#124062",
       "annualFee": 395,
-      "link": "https://i.capitalone.com/JcfV5RlaZ"
+      "link": "https://i.capitalone.com/JcfV5RlaZ",
+      "referralLink": true
     },
     {
       "id": "capital-one-venture-x-business",
@@ -122,7 +125,8 @@
           "effectiveForRenewalsFrom": "2025-10-26"
         }
       ],
-      "link": "https://www.referyourchasecard.com/19x/RASMQPD5JM#reserve"
+      "link": "https://www.referyourchasecard.com/19y/SG3VYU2247",
+      "referralLink": true
     },
     {
       "id": "chase-sapphire-preferred",
@@ -131,9 +135,10 @@
       "issuer": "Chase",
       "color": "#05649A",
       "annualFee": 95,
-      "link": "https://www.referyourchasecard.com/19x/RASMQPD5JM#preferred"
-    },
+      "link": "https://www.referyourchasecard.com/19y/SG3VYU2247",
+      "referralLink": true
     {
+    },
       "id": "citi-strata-premier",
       "name": "Citi Strata Premier",
       "shortname": "Citi Strata Premier",
@@ -211,17 +216,52 @@
       "shortname": "IHG Premier",
       "issuer": "Chase",
       "color": "#6E8997",
-      "annualFee": 99,
-      "link": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club-premier"
+      "annualFee": 150,
+      "annualFeeSchedule": [
+        {
+          "amount": 99,
+          "appliesToAccountsOpenedBefore": "2026-10-01",
+          "validUntilRenewalOnOrAfter": "2027-01-01",
+          "note": "Existing cardmembers move to the $150 fee at their first renewal in 2027"
+        },
+        {
+          "amount": 150,
+          "effectiveForNewAccountsFrom": "2026-10-01",
+          "effectiveForRenewalsFrom": "2027-01-01"
+        }
+      ],
+      "link": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
     },
     {
       "id": "chase-ihg-premier-business",
-      "name": "IHG One Rewards Premier Business",
-      "shortname": "IHG Premier Business",
+      "name": "IHG One Rewards Business",
+      "shortname": "IHG Business",
       "issuer": "Chase",
       "color": "#6E8997",
-      "annualFee": 99,
-      "link": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier"
+      "annualFee": 200,
+      "annualFeeSchedule": [
+        {
+          "amount": 99,
+          "appliesToAccountsOpenedBefore": "2026-10-01",
+          "validUntilRenewalOnOrAfter": "2027-01-01",
+          "note": "Existing cardmembers move to the $200 fee at their first renewal in 2027"
+        },
+        {
+          "amount": 200,
+          "effectiveForNewAccountsFrom": "2026-10-01",
+          "effectiveForRenewalsFrom": "2027-01-01"
+        }
+      ],
+      "link": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+    },
+    {
+      "id": "chase-ihg-premier-select",
+      "name": "IHG One Rewards Premier Select",
+      "shortname": "IHG Premier Select",
+      "issuer": "Chase",
+      "color": "#1F2836",
+      "annualFee": 350,
+      "link": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
     },
     {
       "id": "wells-fargo-autograph",
@@ -239,7 +279,8 @@
       "issuer": "Bilt",
       "color": "#1E4F91",
       "annualFee": 0,
-      "link": "https://www.bilt.com/card"
+      "link": "https://www.bilt.com/card?invite=YRX4YXK6",
+      "referralLink": true
     },
     {
       "id": "bilt-obsidian",
@@ -248,7 +289,8 @@
       "issuer": "Bilt",
       "color": "#23252A",
       "annualFee": 95,
-      "link": "https://www.bilt.com/card"
+      "link": "https://www.bilt.com/card?invite=YRX4YXK6",
+      "referralLink": true
     },
     {
       "id": "bilt-palladium",
@@ -257,7 +299,8 @@
       "issuer": "Bilt",
       "color": "#8E939B",
       "annualFee": 495,
-      "link": "https://www.bilt.com/card"
+      "link": "https://www.bilt.com/card?invite=YRX4YXK6",
+      "referralLink": true
     },
     {
       "id": "capital-one-venture-rewards",
@@ -275,6 +318,10 @@
       "issuer": "Chase",
       "color": "#0F2F57",
       "annualFee": 150,
+      "firstYearAnnualFeeOffer": {
+        "amount": 0,
+        "effectiveForNewAccountsFrom": "2025-03-24"
+      },
       "annualFeeSchedule": [
         {
           "amount": 95,
@@ -359,7 +406,8 @@
       "issuer": "Chase",
       "color": "#0E1C37",
       "annualFee": 795,
-      "link": "https://creditcards.chase.com/a1/reservebusiness0626"
+      "link": "https://www.referyourchasecard.com/21h/20RQHG7S90",
+      "referralLink": true
     },
     {
       "id": "chase-united-club",
@@ -390,11 +438,22 @@
     },
     {
       "id": "citi-aadvantage-executive",
-      "name": "Citi / AAdvantage Executive",
+      "name": "Citi / AAdvantage Executive World Legend Mastercard",
       "shortname": "AAdvantage Executive",
       "issuer": "Citi",
       "color": "#1C2B39",
-      "annualFee": 595,
+      "annualFee": 695,
+      "annualFeeSchedule": [
+        {
+          "amount": 595,
+          "appliesToAccountsOpenedBefore": "2026-08-23",
+          "note": "Legacy fee applies until Citi moves the account to the refreshed pricing"
+        },
+        {
+          "amount": 695,
+          "effectiveForNewAccountsFrom": "2026-08-23"
+        }
+      ],
       "link": "https://creditcards.aa.com/credit-cards/citi-executive-card-american-airlines-direct/"
     },
     {
@@ -485,6 +544,10 @@
       "issuer": "American Express",
       "color": "#1E5C9A",
       "annualFee": 95,
+      "firstYearAnnualFeeOffer": {
+        "amount": 0,
+        "effectiveForNewAccountsFrom": "2021-05-06"
+      },
       "link": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/"
     },
     {
@@ -513,6 +576,177 @@
       "color": "#1E3A5F",
       "annualFee": 95,
       "link": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways"
+    },
+    {
+      "id": "chase-ink-business-preferred",
+      "name": "Ink Business Preferred",
+      "shortname": "Ink Business Preferred",
+      "issuer": "Chase",
+      "color": "#173F73",
+      "annualFee": 95,
+      "link": "https://www.referyourchasecard.com/21h/20RQHG7S90",
+      "referralLink": true
+    },
+    {
+      "id": "amex-delta-gold",
+      "name": "Delta SkyMiles Gold",
+      "shortname": "Delta Gold",
+      "issuer": "American Express",
+      "color": "#C9A227",
+      "annualFee": 150,
+      "firstYearAnnualFeeOffer": {
+        "amount": 0,
+        "effectiveForNewAccountsFrom": "2024-02-01"
+      },
+      "link": "https://www.americanexpress.com/en-us/referral/personal/delta-skymiles-gold-american-express-card?CORID=Y~E~L~E~N~F~G~Z~1~f-1786653068568-501477&GENCODE=349992985479488&XLINK=MYCP&extlink=US-MGM-SPA_WEB_MYCA-copypaste-784-201329-K3QE%3A9846&ref=YELENFGZ1f&v=2",
+      "referralLink": true
+    },
+    {
+      "id": "chase-aeroplan",
+      "name": "Air Canada Aeroplan",
+      "shortname": "Aeroplan",
+      "issuer": "Chase",
+      "color": "#D8292F",
+      "annualFee": 195,
+      "link": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan"
+    },
+    {
+      "id": "wells-fargo-autograph-journey",
+      "name": "Wells Fargo Autograph Journey",
+      "shortname": "Autograph Journey",
+      "issuer": "Wells Fargo",
+      "color": "#7A1E3A",
+      "annualFee": 95,
+      "link": "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/"
+    },
+    {
+      "id": "bofa-atmos-ascent",
+      "name": "Atmos Rewards Ascent",
+      "shortname": "Atmos Ascent",
+      "issuer": "Bank of America",
+      "color": "#00385F",
+      "annualFee": 95,
+      "link": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/"
+    },
+    {
+      "id": "chase-united-business",
+      "name": "United Business",
+      "shortname": "United Business",
+      "issuer": "Chase",
+      "color": "#005DAA",
+      "annualFee": 150,
+      "link": "https://creditcards.chase.com/business-credit-cards/united/united-business-card"
+    },
+    {
+      "id": "chase-southwest-performance-business",
+      "name": "Southwest Rapid Rewards Performance Business",
+      "shortname": "Southwest Performance Business",
+      "issuer": "Chase",
+      "color": "#304CB2",
+      "annualFee": 299,
+      "link": "https://creditcards.chase.com/southwest/performance-business-credit-card"
+    },
+    {
+      "id": "amex-marriott-bevy",
+      "name": "Marriott Bonvoy Bevy",
+      "shortname": "Marriott Bevy",
+      "issuer": "American Express",
+      "color": "#8B5A3C",
+      "annualFee": 250,
+      "link": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/"
+    },
+    {
+      "id": "chase-marriott-bountiful",
+      "name": "Marriott Bonvoy Bountiful",
+      "shortname": "Marriott Bountiful",
+      "issuer": "Chase",
+      "color": "#76513B",
+      "annualFee": 250,
+      "link": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful"
+    },
+    {
+      "id": "bofa-atmos-business",
+      "name": "Atmos Rewards Visa Signature Business",
+      "shortname": "Atmos Business",
+      "issuer": "Bank of America",
+      "color": "#004B76",
+      "annualFee": 70,
+      "link": "https://business.bankofamerica.com/en/credit-cards/atmos-rewards"
+    },
+    {
+      "id": "amex-blue-business-plus",
+      "name": "American Express Blue Business Plus",
+      "shortname": "Blue Business Plus",
+      "issuer": "American Express",
+      "color": "#4A90C2",
+      "annualFee": 0,
+      "link": "https://americanexpress.com/en-us/referral/bluebusinessplus-credit-card?ref=ANDREFGl4z&XL=MIMNS",
+      "referralLink": true
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "name": "Chase Freedom Unlimited",
+      "shortname": "Freedom Unlimited",
+      "issuer": "Chase",
+      "color": "#2B64A5",
+      "annualFee": 0,
+      "link": "https://www.referyourchasecard.com/18n/HA0M5QJRUQ",
+      "referralLink": true
+    },
+    {
+      "id": "chase-freedom-flex",
+      "name": "Chase Freedom Flex",
+      "shortname": "Freedom Flex",
+      "issuer": "Chase",
+      "color": "#3C6F9F",
+      "annualFee": 0,
+      "link": "https://www.referyourchasecard.com/18n/HA0M5QJRUQ",
+      "referralLink": true
+    },
+    {
+      "id": "us-bank-altitude-go",
+      "name": "U.S. Bank Altitude Go",
+      "shortname": "Altitude Go",
+      "issuer": "U.S. Bank",
+      "color": "#B3262E",
+      "annualFee": 0,
+      "link": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html"
+    },
+    {
+      "id": "amex-blue-cash-everyday",
+      "name": "American Express Blue Cash Everyday",
+      "shortname": "Blue Cash Everyday",
+      "issuer": "American Express",
+      "color": "#2D72B8",
+      "annualFee": 0,
+      "link": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-everyday/"
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "shortname": "Citi Double Cash",
+      "issuer": "Citi",
+      "color": "#1B4F9C",
+      "annualFee": 0,
+      "link": "https://www.citi.com/credit-cards/citi-double-cash-credit-card"
+    },
+    {
+      "id": "citi-costco-anywhere",
+      "name": "Costco Anywhere Visa by Citi",
+      "shortname": "Citi Costco",
+      "issuer": "Citi",
+      "color": "#2F3338",
+      "annualFee": 0,
+      "link": "https://www.citi.com/credit-cards/costco-anywhere-visa-card"
+    },
+    {
+      "id": "capital-one-savor",
+      "name": "Capital One Savor Rewards",
+      "shortname": "Capital One Savor",
+      "issuer": "Capital One",
+      "color": "#C85A24",
+      "annualFee": 0,
+      "link": "https://www.capitalone.com/credit-cards/savor/"
     }
   ],
   "benefits": [
@@ -531,7 +765,7 @@
               "12": 35
             }
           },
-          "description": "Monthly Uber Cash credits for Uber rides and Uber Eats orders ($15/month, $35 in December). Enrollment required"
+          "description": "Get $15 in Uber Cash each month, plus $35 in December, for U.S. Uber rides and Uber Eats orders. Enrollment required."
         },
         {
           "id": "amex-platinum-saks",
@@ -545,7 +779,7 @@
             "replacementExpected": true,
             "sourceUrl": "https://www.nerdwallet.com/travel/news/amex-platinum-saks-credit"
           },
-          "description": "Statement credits for purchases at Saks Fifth Avenue (up to $50 per semi-annual period). Enrollment required"
+          "description": "Get up to $50 back on Saks Fifth Avenue purchases every six months, through June 30, 2026. Enrollment required."
         },
         {
           "id": "amex-platinum-entertainment",
@@ -553,7 +787,7 @@
           "category": "Entertainment",
           "amount": 25,
           "resetPeriod": "Monthly",
-          "description": "Monthly statement credits for eligible digital entertainment purchases including Disney+, ESPN+, Hulu, Paramount+, Peacock, The New York Times, The Wall Street Journal, YouTube Premium, and YouTube TV. Enrollment required"
+          "description": "Get up to $25 back each month on eligible Disney+, ESPN+, Hulu, Paramount+, Peacock, The New York Times, The Wall Street Journal, YouTube Premium, and YouTube TV purchases. Enrollment required."
         },
         {
           "id": "amex-platinum-airline",
@@ -561,7 +795,7 @@
           "category": "AirTravel",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for incidental airline fees with one qualifying airline. Enrollment required, and you must select a qualifying airline"
+          "description": "Get up to $200 back each year on incidental fees from one airline you select. Enrollment required."
         },
         {
           "id": "amex-platinum-hotel",
@@ -569,7 +803,7 @@
           "category": "Accommodation",
           "amount": 300,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $300 back in statement credits semi-annually on prepaid Fine Hotels + Resorts or The Hotel Collection bookings through Amex Travel. Minimum 2-night stay required with The Hotel Collection. You don’t need to complete the stay in the period where you used the credit. Enrollment required"
+          "description": "Get up to $300 back every six months on prepaid Fine Hotels + Resorts or The Hotel Collection bookings through Amex Travel. The Hotel Collection requires a two-night stay, but the stay can happen after the credit period ends. Enrollment required."
         },
         {
           "id": "amex-platinum-resy",
@@ -577,7 +811,7 @@
           "category": "Dining",
           "amount": 100,
           "resetPeriod": "Quarterly",
-          "description": "Up to $100 in statement credits each quarter after using the card to make eligible purchases at Resy-affiliated restaurants. Restaurant gift cards purchased online via Toast or at the restaurant also qualify for the credit. Enrollment required"
+          "description": "Get up to $100 back each quarter on eligible purchases at U.S. Resy restaurants and, effective September 15, 2026, eligible prepaid reservations and deposits made directly through Tock. Enrollment required."
         },
         {
           "id": "amex-platinum-lululemon",
@@ -585,7 +819,7 @@
           "category": "Shopping",
           "amount": 75,
           "resetPeriod": "Quarterly",
-          "description": "Up to $75 back in statement credits each quarter for eligible purchases at retail and online Lululemon locations in the U.S. Physical gift cards purchased online or in-store are eligible. Enrollment required"
+          "description": "Get up to $75 back each quarter on eligible U.S. Lululemon purchases in stores or online. Enrollment required."
         },
         {
           "id": "amex-platinum-equinox",
@@ -593,7 +827,7 @@
           "category": "Wellness",
           "amount": 300,
           "resetPeriod": "Yearly",
-          "description": "Up to $300 in statement credits each calendar year for Equinox+ digital subscription or Equinox club membership. Enrollment required"
+          "description": "Get up to $300 back each calendar year on an Equinox+ subscription or Equinox club membership. Enrollment required."
         },
         {
           "id": "amex-platinum-walmart",
@@ -601,7 +835,7 @@
           "category": "Shopping",
           "amount": 12.95,
           "resetPeriod": "Monthly",
-          "description": "Monthly statement credit for Walmart+ membership. Enrollment required"
+          "description": "Get up to $12.95 back each month on a Walmart+ membership. Enrollment required."
         },
         {
           "id": "amex-platinum-centurion-lounge",
@@ -609,7 +843,7 @@
           "category": "AirTravel",
           "amount": -50,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Centurion Lounges and partner lounges worldwide, for cardholder only"
+          "description": "Access Centurion Lounges and participating partner lounges worldwide. Access is limited to the cardholder."
         },
         {
           "id": "amex-platinum-priority-pass",
@@ -617,7 +851,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership with access to 1,300+ lounges worldwide"
+          "description": "Get a Priority Pass Select membership with access to more than 1,300 lounges worldwide."
         },
         {
           "id": "amex-platinum-delta-skyclub",
@@ -626,7 +860,7 @@
           "amount": -500,
           "resetPeriod": "Yearly",
           "usageCount": 10,
-          "description": "10 complimentary visits per year to Delta Sky Club when flying Delta, excluding Basic Economy (February 1 - January 31)"
+          "description": "Get 10 Delta Sky Club visits from February 1 through January 31 when flying Delta. Basic Economy trips do not qualify."
         },
         {
           "id": "amex-platinum-clear",
@@ -634,7 +868,7 @@
           "category": "AirTravel",
           "amount": 219,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for CLEAR+ Membership (subject to auto-renewal). Sign up and pay with your Platinum Card to receive up to $219 in statement credits per calendar year. Enrollment required"
+          "description": "Get up to $219 back each calendar year on a CLEAR+ membership paid with the card. The membership automatically renews. Enrollment required."
         },
         {
           "id": "amex-platinum-global-entry",
@@ -642,7 +876,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry application fee up to $120 or TSA PreCheck application fee when charged to the card"
+          "description": "Get up to $120 back every four years when you pay a Global Entry or TSA PreCheck application fee with the card."
         },
         {
           "id": "amex-platinum-marriottgold",
@@ -650,7 +884,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "With Marriott Bonvoy® Gold Elite status, you can receive upgrades to enhanced rooms upon check-in when available. Available at hotels participating in Marriott Bonvoy when booked with a Qualifying Rate. Enrollment required"
+          "description": "Get Marriott Bonvoy Gold Elite status, including room upgrades when available on qualifying stays at participating hotels. Enrollment required."
         },
         {
           "id": "amex-platinum-hiltongold",
@@ -658,7 +892,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Hilton Honors Gold status offers you a world of privileges and benefits when you book an eligible stay directly with Hilton or an Accredited Travel Agent. Enrollment required"
+          "description": "Get Hilton Honors Gold status for eligible stays booked directly with Hilton or through an accredited travel agent. Enrollment required."
         },
         {
           "id": "amex-platinum-leadersclub",
@@ -666,7 +900,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Leaders Club Sterling Status from The Leading Hotels of the World®. Enrollment required"
+          "description": "Get Leaders Club Sterling Status with The Leading Hotels of the World. Enrollment required."
         },
         {
           "id": "amex-platinum-oura-ring",
@@ -674,7 +908,7 @@
           "category": "Wellness",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Up to $200 in statement credits when you use your Platinum Card to purchase an Oura Ring at Ouraring.com each calendar year. Enrollment required"
+          "description": "Get up to $200 back each calendar year on an Oura Ring bought at Ouraring.com with the card. Enrollment required."
         }
       ]
     },
@@ -687,7 +921,7 @@
           "category": "Technology",
           "amount": 150,
           "resetPeriod": "Yearly",
-          "description": "Up to $150 in statement credits each calendar year for eligible U.S. Dell Technologies purchases, plus an additional $1,000 statement credit after spending $5,000 or more on those purchases in a calendar year. Enrollment required"
+          "description": "Get up to $150 back each calendar year on eligible U.S. Dell Technologies purchases, plus another $1,000 after spending at least $5,000 with Dell that year. Enrollment required."
         },
         {
           "id": "amex-platinum-business-wireless",
@@ -695,7 +929,7 @@
           "category": "Technology",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Monthly statement credits for wireless phone service purchases with U.S. wireless providers. Enrollment required"
+          "description": "Get up to $10 back each month on service from U.S. wireless providers. Enrollment required."
         },
         {
           "id": "amex-platinum-business-adobe",
@@ -703,7 +937,7 @@
           "category": "Technology",
           "amount": 250,
           "resetPeriod": "Yearly",
-          "description": "Statement credit per calendar year after you spend $600+ on U.S. purchases directly with Adobe. Enrollment required"
+          "description": "Get $250 back each calendar year after spending at least $600 directly with Adobe in the U.S. Enrollment required."
         },
         {
           "id": "amex-platinum-business-indeed",
@@ -711,7 +945,7 @@
           "category": "Business",
           "amount": 90,
           "resetPeriod": "Quarterly",
-          "description": "Up to $90 in statement credits each quarter for eligible direct Indeed purchases, up to $360 per calendar year. Enrollment required"
+          "description": "Get up to $90 back each quarter on eligible purchases made directly with Indeed, up to $360 per calendar year. Enrollment required."
         },
         {
           "id": "amex-platinum-business-chatgpt",
@@ -719,7 +953,7 @@
           "category": "Business",
           "amount": 300,
           "resetPeriod": "Yearly",
-          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions. Enrollment required"
+          "description": "Get up to $300 back each calendar year on ChatGPT Business subscriptions purchased in the U.S. Enrollment required."
         },
         {
           "id": "amex-platinum-business-airline",
@@ -727,7 +961,7 @@
           "category": "AirTravel",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for incidental airline fees with one qualifying airline. Must select airline, and enrollment is required. Qualifying airlines include Alaska Airlines, American Airlines, Delta Air Lines, Hawaiian Airlines, JetBlue Airways, Spirit Airlines, Southwest Airlines, and United Airlines"
+          "description": "Get up to $200 back each year on incidental fees from one airline you select. Choose from Alaska, American, Delta, Hawaiian, JetBlue, Spirit, Southwest, or United. Enrollment required."
         },
         {
           "id": "amex-platinum-business-hotel",
@@ -735,7 +969,7 @@
           "category": "Accommodation",
           "amount": 300,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $300 back in statement credits semi-annually on prepaid Fine Hotels + Resorts or The Hotel Collection bookings through Amex Travel. Minimum 2-night stay required with The Hotel Collection. Enrollment required"
+          "description": "Get up to $300 back every six months on prepaid Fine Hotels + Resorts or The Hotel Collection bookings through Amex Travel. The Hotel Collection requires a two-night stay. Enrollment required."
         },
         {
           "id": "amex-platinum-business-hilton",
@@ -743,7 +977,7 @@
           "category": "Accommodation",
           "amount": 50,
           "resetPeriod": "Quarterly",
-          "description": "Up to $50 back in statement credits. Enrollment and Hilton for Business membership is required"
+          "description": "Get up to $50 back each quarter, up to $200 per calendar year, on eligible purchases charged directly with properties in the Hilton portfolio. Enrollment and a Hilton for Business membership are required."
         },
         {
           "id": "amex-platinum-business-centurion",
@@ -751,7 +985,7 @@
           "category": "AirTravel",
           "amount": -50,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Centurion Lounges and partner lounges worldwide for cardholder and up to 2 guests"
+          "description": "Access Centurion Lounges and participating partner lounges worldwide. Guest access fees and policies vary by lounge; complimentary Centurion Lounge guest access requires meeting the annual eligible-spend requirement."
         },
         {
           "id": "amex-platinum-business-priority-pass",
@@ -759,7 +993,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership with access to 1,300+ lounges worldwide"
+          "description": "Get a Priority Pass Select membership with access to more than 1,300 lounges worldwide."
         },
         {
           "id": "amex-platinum-business-delta",
@@ -768,7 +1002,7 @@
           "amount": -500,
           "resetPeriod": "Yearly",
           "usageCount": 10,
-          "description": "10 complimentary visits per year to Delta Sky Club when flying Delta"
+          "description": "Get 10 Delta Sky Club visits from February 1 through January 31 when flying Delta. Basic Economy trips do not qualify."
         },
         {
           "id": "amex-platinum-business-global-entry",
@@ -776,7 +1010,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee after you pay the application fee with the Card"
+          "description": "Get up to $120 back every four years when you pay a Global Entry or TSA PreCheck application fee with the card."
         },
         {
           "id": "amex-platinum-business-clear",
@@ -784,7 +1018,7 @@
           "category": "AirTravel",
           "amount": 219,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for CLEAR+ Membership (subject to auto-renewal). Sign up and pay with your Platinum Card to receive up to $219 in statement credits per calendar year. Enrollment required"
+          "description": "Get up to $219 back each calendar year on a CLEAR+ membership paid with the card. The membership automatically renews. Enrollment required."
         },
         {
             "id": "amex-platinum-business-hotel-collection",
@@ -792,7 +1026,7 @@
             "category": "Accommodation",
             "amount": 0,
             "resetPeriod": "Never",
-            "description": "$100 experience credit on qualifying The Hotel Collection bookings through Amex Travel. Minimum 2-night stay required"
+          "description": "Get a $100 experience credit on qualifying two-night-or-longer Hotel Collection stays booked through Amex Travel."
         },
         {
           "id": "amex-platinum-business-leadersclub",
@@ -800,7 +1034,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Leaders Club Sterling Status from The Leading Hotels of the World®. Enrollment required"
+          "description": "Get Leaders Club Sterling Status with The Leading Hotels of the World. Enrollment required."
         },
         {
           "id": "amex-platinum-business-points-back",
@@ -808,7 +1042,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Earn 35% of points back when you pay with points for flights booked through Amex Travel with your selected qualifying airline, up to 1,000,000 points back per calendar year"
+          "description": "Get 35% of your points back when using points for Amex Travel flights with your selected airline, up to 1,000,000 points back per calendar year."
         }
       ]
     },
@@ -821,7 +1055,7 @@
           "category": "Dining",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Monthly statement credits for eligible dining purchases at Grubhub, The Cheesecake Factory, Goldbelly, Wine.com, and Five Guys. Enrollment required"
+          "description": "Get up to $10 back each month at Grubhub, The Cheesecake Factory, Goldbelly, Wine.com, and Five Guys. Enrollment required."
         },
         {
           "id": "amex-gold-uber",
@@ -829,7 +1063,7 @@
           "category": "GroundTravel",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Monthly Uber Cash credits for Uber rides and Uber Eats orders in the U.S. Enrollment required. Add your Gold card to your Uber account"
+          "description": "Get $10 in Uber Cash each month for U.S. Uber rides and Uber Eats orders. Add the card to your Uber account and enroll to use the benefit."
         },
         {
           "id": "amex-gold-resy",
@@ -837,7 +1071,7 @@
           "category": "Dining",
           "amount": 50,
           "resetPeriod": "Semi-Annual",
-          "description": "Annual statement credit for eligible Resy restaurant dining and gift card purchases. Enrollment required"
+          "description": "Get up to $50 back every six months on eligible Resy restaurant and gift card purchases. Enrollment required."
         },
         {
             "id": "amex-gold-hotel-collection",
@@ -845,7 +1079,7 @@
             "category": "Accommodation",
             "amount": 0,
             "resetPeriod": "Never",
-            "description": "$100 credit on every The Hotel Collection bookings through AmexTravel.com. Minimum 2-night stay required"
+          "description": "Get a $100 credit on each Hotel Collection stay of at least two nights booked through AmexTravel.com."
         },
         {
           "id": "amex-gold-dunkin",
@@ -853,7 +1087,7 @@
           "category": "Dining",
           "amount": 7,
           "resetPeriod": "Monthly",
-          "description": "Monthly statement credit after you pay with your Gold card at U.S. Dunkin' locations. Enrollment required"
+          "description": "Get up to $7 back each month at U.S. Dunkin’ locations when you pay with the card. Enrollment required."
         }
       ]
     },
@@ -866,7 +1100,7 @@
           "category": "Business",
           "amount": 20,
           "resetPeriod": "Monthly",
-          "description": "Earn up to $20 in statement credits monthly after you use the Business Gold Card for eligible U.S. purchases at FedEx (through 10/01/2026), Grubhub, and Office Supply Stores. Enrollment required"
+          "description": "Get up to $20 back each month on eligible U.S. purchases at Grubhub and office supply stores. FedEx purchases also qualify through October 1, 2026. Enrollment required."
         },
         {
           "id": "amex-gold-business-chatgpt",
@@ -874,7 +1108,7 @@
           "category": "Business",
           "amount": 300,
           "resetPeriod": "Yearly",
-          "description": "Up to $300 in statement credits per calendar year on U.S. purchases of ChatGPT Business subscriptions. Enrollment required"
+          "description": "Get up to $300 back each calendar year on ChatGPT Business subscriptions purchased in the U.S. Enrollment required."
         },
         {
           "id": "amex-gold-business-squarespace",
@@ -882,7 +1116,7 @@
           "category": "Business",
           "amount": 150,
           "resetPeriod": "Yearly",
-          "description": "Up to $150 in statement credits per calendar year for U.S. purchases with Squarespace. Enrollment required"
+          "description": "Get up to $150 back each calendar year on U.S. Squarespace purchases. Enrollment required."
         },
         {
           "id": "amex-gold-walmart-credit",
@@ -890,7 +1124,7 @@
           "category": "Shopping",
           "amount": 12.95,
           "resetPeriod": "Monthly",
-          "description": "Statement credit for monthly Walmart+ membership after you pay for Walmart+ each month with your Business Gold Card. Enrollment required"
+          "description": "Get up to $12.95 back each month on a Walmart+ membership paid with the card. Enrollment required."
         }
       ]
     },
@@ -903,7 +1137,7 @@
           "category": "GeneralTravel",
           "amount": 300,
           "resetPeriod": "Anniversary",
-          "description": "Statement credit for travel purchases booked through Capital One Travel portal. Resets on card anniversary"
+          "description": "Get up to $300 back on travel booked through Capital One Travel each cardmember year."
         },
         {
           "id": "venture-x-anniversary-miles",
@@ -911,7 +1145,7 @@
           "category": "Rewards",
           "amount": -100,
           "resetPeriod": "Anniversary",
-          "description": "10,000 bonus miles awarded each account anniversary (valued at $100 or more)"
+          "description": "Get 10,000 bonus miles each account anniversary."
         },
         {
           "id": "venture-x-lounge",
@@ -919,7 +1153,7 @@
           "category": "AirTravel",
           "amount": -90,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Capital One Lounge and Landing locations and 1,300+ participating Priority Pass lounges worldwide"
+          "description": "Access Capital One Lounges, Capital One Landings, and more than 1,300 participating Priority Pass lounges worldwide."
         },
         {
           "id": "venture-x-hertz",
@@ -927,7 +1161,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hertz President's Circle elite status"
+          "description": "Get Hertz President’s Circle status."
         },
         {
           "id": "venture-x-global-entry",
@@ -935,7 +1169,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 for Global Entry or TSA PreCheck application fee every 4 years"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "venture-x-premier-collection",
@@ -943,7 +1177,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Up to $100 experience credit on eligible Premier Collection hotel and vacation rental bookings through Capital One Travel"
+          "description": "Get up to a $100 experience credit on eligible Premier Collection hotel and vacation-rental bookings through Capital One Travel."
         }
       ]
     },
@@ -956,7 +1190,7 @@
           "category": "GeneralTravel",
           "amount": 300,
           "resetPeriod": "Anniversary",
-          "description": "Annual $300 credit for bookings through Capital One Business Travel. Resets on card anniversary"
+          "description": "Get up to $300 back on bookings through Capital One Business Travel each cardmember year."
         },
         {
           "id": "venture-x-business-anniversary-miles",
@@ -964,7 +1198,7 @@
           "category": "Rewards",
           "amount": -100,
           "resetPeriod": "Anniversary",
-          "description": "10,000 bonus miles awarded each account anniversary (valued at $100 or more)"
+          "description": "Get 10,000 bonus miles each account anniversary."
         },
         {
           "id": "venture-x-business-lounge",
@@ -972,7 +1206,7 @@
           "category": "AirTravel",
           "amount": -90,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Capital One Lounge and Landing locations and 1,300+ participating Priority Pass lounges worldwide"
+          "description": "Access Capital One Lounges, Capital One Landings, and more than 1,300 participating Priority Pass lounges worldwide."
         },
         {
           "id": "venture-x-business-global-entry",
@@ -980,7 +1214,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 for Global Entry or TSA PreCheck application fee every 4 years"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "venture-x-business-hertz",
@@ -988,7 +1222,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hertz President's Circle elite status"
+          "description": "Get Hertz President’s Circle status."
         },
         {
           "id": "venture-x-business-premier-collection",
@@ -996,7 +1230,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Up to $100 experience credit on eligible Premier Collection hotel and vacation rental bookings through Capital One Business Travel"
+          "description": "Get up to a $100 experience credit on eligible Premier Collection hotel and vacation-rental bookings through Capital One Business Travel."
         }
       ]
     },
@@ -1009,7 +1243,7 @@
           "category": "Accommodation",
           "amount": 200,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $200 in statement credits semi-annually (up to $400/year) for eligible purchases made directly with participating Hilton resorts"
+          "description": "Get up to $200 back semi-annually (up to $400/year) for eligible purchases made directly with participating Hilton resorts."
         },
         {
           "id": "hilton-aspire-airline",
@@ -1017,7 +1251,7 @@
           "category": "AirTravel",
           "amount": 50,
           "resetPeriod": "Quarterly",
-          "description": "Up to $50 in statement credits each quarter (up to $200/year) on flights booked directly with an airline or through AmexTravel.com"
+          "description": "Get up to $50 back each quarter (up to $200/year) on flights booked directly with an airline or through AmexTravel.com."
         },
         {
           "id": "hilton-aspire-free-night",
@@ -1033,7 +1267,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hilton Honors Diamond elite status with 100% bonus on base points, premium Wi-Fi, and space-available room upgrades at select properties"
+          "description": "Get Hilton Honors Diamond elite status with 100% bonus on base points, premium Wi-Fi, and space-available room upgrades at select properties."
         },
         {
           "id": "hilton-aspire-clear-credit",
@@ -1041,7 +1275,7 @@
           "category": "AirTravel",
           "amount": 219,
           "resetPeriod": "Yearly",
-          "description": "Up to $219 per calendar year in statement credits for a CLEAR+ membership (subject to auto-renewal)"
+          "description": "Get up to $219 back each calendar year on a CLEAR+ membership. The membership automatically renews."
         },
         {
           "id": "hilton-aspire-waldorf-conrad",
@@ -1062,7 +1296,7 @@
           "category": "Accommodation",
           "amount": 50,
           "resetPeriod": "Quarterly",
-          "description": "Up to $50 in statement credits each quarter of the calendar year (up to $200/year) for eligible purchases charged directly with a property in the Hilton portfolio"
+          "description": "Get up to $50 back each quarter of the calendar year (up to $200/year) for eligible purchases charged directly with a property in the Hilton portfolio."
         },
         {
           "id": "hilton-surpass-free-night",
@@ -1078,7 +1312,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hilton Honors Gold status with benefits including an 80% bonus on base points, space-available room upgrades, and daily food and beverage credits at eligible U.S. hotels"
+          "description": "Get Hilton Honors Gold status with benefits including an 80% bonus on base points, space-available room upgrades, and daily food and beverage credits at eligible U.S. hotels."
         },
         {
           "id": "hilton-surpass-diamond-status",
@@ -1094,7 +1328,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary National Car Rental Emerald Club Executive status"
+          "description": "Get National Car Rental Emerald Club Executive status."
         }
       ]
     },
@@ -1107,7 +1341,7 @@
           "category": "GeneralTravel",
           "amount": 300,
           "resetPeriod": "Anniversary",
-          "description": "Statement credit for travel purchases including airfare, hotels, car rentals, cruises, and more. Resets on card anniversary date"
+          "description": "Get up to $300 back on travel purchases such as airfare, hotels, car rentals, and cruises each cardmember year."
         },
         {
           "id": "chase-reserve-the-edit-credit",
@@ -1130,7 +1364,7 @@
             "endDateMeaning": "lastEligiblePurchaseDate",
             "sourceUrl": "https://account.chase.com/sapphire/reserve/disclosures"
           },
-          "description": "Get up to $250 in statement credits through December 31, 2026 on prepaid Chase Travel hotel bookings for stays with IHG® Hotels & Resorts, Montage Hotels & Resorts, Pendry Hotels & Resorts, Omni Hotels & Resorts, Virgin Hotels, Minor Hotels, and Pan Pacific Hotels and Resorts. Two-night minimum required. Purchases that qualify will not earn points. Tip: Can be combined with the Edit Hotel Credit"
+          "description": "Get up to $250 back through December 31, 2026, on prepaid Chase Travel stays with participating IHG, Montage, Pendry, Omni, Virgin, Minor, and Pan Pacific hotels. A two-night stay is required, and qualifying purchases do not earn points."
         },
         {
           "id": "chase-reserve-appletv",
@@ -1143,7 +1377,7 @@
             "endDateMeaning": "subscriptionEndDate",
             "sourceUrl": "https://account.chase.com/sapphire/reserve/disclosures"
           },
-          "description": "Complimentary Apple TV+ and Apple Music subscriptions through June 22, 2027"
+          "description": "Get Apple TV+ and Apple Music subscriptions through June 22, 2027."
         },
         {
           "id": "chase-reserve-sapphire-tables",
@@ -1151,7 +1385,7 @@
           "category": "Dining",
           "amount": 150,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $300 annual credit for dining reservations made through Chase Sapphire Reserve Exclusive Tables at participating restaurants.  Taxes and tips will get credited. Activation required. Resets each calendar year"
+          "description": "Get up to $300 back each calendar year on participating Chase Sapphire Reserve Exclusive Tables reservations, including taxes and tips. Activation required."
         },
         {
           "id": "chase-reserve-stubhub",
@@ -1170,15 +1404,17 @@
           "id": "chase-reserve-doordash",
           "name": "DoorDash DashPass & Credits",
           "category": "Dining",
-          "amount": 25,
+          "amount": 35,
           "resetPeriod": "Monthly",
           "availability": {
-            "activationDeadline": "2027-12-31",
+            "startDate": "2026-10-01",
+            "endDate": "2029-12-31",
+            "activationDeadline": "2029-12-31",
             "minimumDurationMonths": 12,
-            "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://media.chase.com/news/chase-doordash-benefits"
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://www.chase.com/sapphire-cards/personal/reserve"
           },
-          "description": "Complimentary DoorDash DashPass membership plus up to $25 in monthly promos for DoorDash orders: one $5 monthly promo for restaurant orders and two $10 monthly promos for grocery, beauty, electronics, and other non-restaurant orders. Activation required"
+          "description": "Get at least 12 months of DoorDash DashPass plus up to $35 in monthly promos: one $15 promo for any qualifying order and two $10 promos for eligible non-restaurant orders. Activate by December 31, 2029."
         },
         {
           "id": "chase-reserve-instacart",
@@ -1186,7 +1422,11 @@
           "category": "Shopping",
           "amount": 15,
           "resetPeriod": "Monthly",
-          "description": "Complimentary Instacart+ membership plus up to $15 in statement credits monthly for eligible Instacart purchases (minimum $35 order). Activation required"
+          "availability": {
+            "endDate": "2025-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate"
+          },
+          "description": "Get Instacart+ and up to $15 back each month on eligible Instacart purchases of at least $35. Activation required. Benefit ends December 31, 2025."
         },
         {
           "id": "chase-reserve-lyft",
@@ -1199,7 +1439,7 @@
             "endDateMeaning": "lastEligiblePurchaseDate",
             "sourceUrl": "https://account.chase.com/sapphire/reserve/disclosures"
           },
-          "description": "Up to $10 in statement credits monthly for Lyft rides through September 30, 2027. Activation required"
+          "description": "Get up to $10 back monthly for Lyft rides through September 30, 2027. Activation required."
         },
         {
           "id": "chase-reserve-peloton",
@@ -1212,7 +1452,7 @@
             "endDateMeaning": "lastEligiblePurchaseDate",
             "sourceUrl": "https://account.chase.com/sapphire/reserve/disclosures"
           },
-          "description": "Up to $120 in statement credits each year for eligible Peloton memberships through December 31, 2027. Activation required"
+          "description": "Get up to $120 back each year for eligible Peloton memberships through December 31, 2027. Activation required."
         },
         {
           "id": "chase-reserve-priority-pass",
@@ -1220,7 +1460,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership with access to 1,300+ lounges worldwide for cardholder and up to 2 guests"
+          "description": "Get Priority Pass Select membership with access to 1,300+ lounges worldwide for cardholder and up to 2 guests."
         },
         {
           "id": "chase-reserve-sapphire-lounge",
@@ -1228,7 +1468,7 @@
           "category": "AirTravel",
           "amount": -59,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Chase Sapphire Lounges by The Club for cardholder and up to 2 guests"
+          "description": "Get access to Chase Sapphire Lounges by The Club for cardholder and up to 2 guests."
         },
         {
           "id": "chase-reserve-ihg-diamond",
@@ -1236,7 +1476,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Complimentary IHG One Rewards Diamond Elite Status after spending $75k each calendar year. Enrollment required"
+          "description": "Get IHG One Rewards Diamond Elite Status after spending $75k each calendar year. Enrollment required."
         },
         {
           "id": "chase-reserve-sw",
@@ -1252,7 +1492,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         }
       ]
     },
@@ -1265,7 +1505,7 @@
           "category": "Accommodation",
           "amount": 100,
           "resetPeriod": "Anniversary",
-          "description": "Statement credit for hotel stays booked through Chase Travel. Resets on card anniversary date"
+          "description": "Get up to $100 back on Chase Travel hotel stays each cardmember year."
         },
         {
           "id": "chase-preferred-global-entry",
@@ -1273,13 +1513,13 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         },
         {
           "id": "chase-preferred-appletv",
           "name": "Apple TV+ Subscription",
           "category": "Entertainment",
-          "amount": 100,
+          "amount": 180,
           "resetPeriod": "Never",
           "availability": {
             "activationDeadline": "2026-12-31",
@@ -1287,7 +1527,7 @@
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://media.chase.com/news/Meet-the-New-Chase-Sapphire-Preferred"
           },
-          "description": "Complimentary Apple TV+ subscription for one year when activated by December 31, 2026"
+          "description": "Get at least 12 months of complimentary Apple TV when activated through Chase by December 31, 2026, a $180 value."
         },
         {
           "id": "chase-preferred-dashpass",
@@ -1296,12 +1536,12 @@
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
-            "activationDeadline": "2027-12-31",
+            "activationDeadline": "2029-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+            "sourceUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred"
           },
-          "description": "Complimentary DoorDash DashPass membership for minimum 1 year after activation, plus one $10 monthly promo on eligible non-restaurant DoorDash orders"
+          "description": "Activate complimentary DoorDash DashPass by December 31, 2029, for membership through December 31, 2029 or for 12 months, whichever is longer. While enrolled, get one $10 monthly promo for a qualifying non-restaurant DoorDash order when paying with the card used to activate DashPass."
         }
       ]
     },
@@ -1314,7 +1554,7 @@
           "category": "Accommodation",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for hotel stays booked through Citi Travel portal (minimum 2-night stay). Resets each calendar year"
+          "description": "Get up to $100 back each calendar year on Citi Travel hotel stays of at least two nights."
         }
       ]
     },
@@ -1327,7 +1567,7 @@
           "category": "Accommodation",
           "amount": 300,
           "resetPeriod": "Yearly",
-          "description": "Statement credit for hotel stays booked through Citi Travel portal (minimum 2-night stay, once per calendar year)"
+          "description": "Get up to $300 back once each calendar year on a Citi Travel hotel stay of at least two nights."
         },
         {
           "id": "citi-elite-splurge",
@@ -1335,7 +1575,7 @@
           "category": "Shopping",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Up to $200 in statement credits each calendar year on your choice of up to two brands: 1stDibs, American Airlines, Best Buy, Future Personal Training, and Live Nation"
+          "description": "Get up to $200 back each calendar year on your choice of up to two brands: 1stDibs, American Airlines, Best Buy, Future Personal Training, and Live Nation."
         },
         {
           "id": "citi-elite-blacklane",
@@ -1343,7 +1583,7 @@
           "category": "GroundTravel",
           "amount": 100,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $200 in statement credits annually when you book with Blacklane"
+          "description": "Get up to $200 back annually when you book with Blacklane."
         },
         {
           "id": "citi-elite-loungepasses",
@@ -1360,7 +1600,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee after you pay the application fee with the Card"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee paid with the card."
         },
         {
           "id": "citi-elite-priority-pass",
@@ -1368,7 +1608,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership with access to 1,500+ lounges worldwide"
+          "description": "Get Priority Pass Select membership with access to 1,500+ lounges worldwide."
         }
       ]
     },
@@ -1390,7 +1630,7 @@
           "amount": -130,
           "resetPeriod": "Quarterly",
           "usageCount": 2,
-          "description": "2 Alaska lounge passes per quarter, when flying Alaska Airlines. Lounge passes are valid until the end of the quarter in which they are issued. Each pass admits one adult and up to two accompanied children (under 21) for same-day access to all Alaska Lounge locations."
+          "description": "Get two Alaska Lounge passes each quarter when flying Alaska Airlines. Each pass expires at the end of the quarter and admits one adult with up to two children under 21 for same-day access."
         },
         {
           "id": "alaska-summit-anniversary-statuspoints",
@@ -1398,7 +1638,7 @@
           "category": "Rewards",
           "amount": -100,
           "resetPeriod": "Anniversary",
-          "description": "On each account anniversary year you will receive 10,000 status points. Plus, earn 1 status point for every $2 spent on net purchases"
+          "description": "Get 10,000 status points each account anniversary, plus one status point for every $2 in net purchases."
         },
         {
           "id": "alaska-summit-global-entry",
@@ -1406,7 +1646,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee after you pay the application fee with the card"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee paid with the card."
         },
         {
           "id": "alaska-summit-checked-bag",
@@ -1444,7 +1684,7 @@
           "category": "AirTravel",
           "amount": -50,
           "resetPeriod": "Never",
-          "description": "Complimentary access to The Centurion® Lounge when you book your Delta flight with your Reserve Card"
+          "description": "Get access to The Centurion® Lounge when you book your Delta flight with your Reserve Card."
         },
         {
           "id": "delta-reserve-checked-bag",
@@ -1468,7 +1708,7 @@
           "category": "GroundTravel",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month after using your Delta SkyMiles Reserve American Express Card on U.S. rideshare purchases with select providers"
+          "description": "Get up to $10 back each month after using the card on U.S. rideshare purchases with select providers."
         },
         {
           "id": "delta-reserve-priority-boarding",
@@ -1484,7 +1724,7 @@
           "category": "Dining",
           "amount": 20,
           "resetPeriod": "Monthly",
-          "description": "Earn up to $20 per month in statement credits on dining and eligible purchases at Resy-affiliated restaurants"
+          "description": "Get up to $20 back each month on dining and eligible purchases at Resy restaurants."
         },
         {
           "id": "delta-reserve-global-entry",
@@ -1492,7 +1732,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
             "id": "delta-reserve-hotel",
@@ -1500,7 +1740,7 @@
             "category": "Accommodation",
             "amount": 200,
             "resetPeriod": "Yearly",
-            "description": "Annual statement credit of up to $200 after using your Card to book prepaid hotels or vacation rentals through Delta Stays on delta.com"
+          "description": "Get up to $200 back each year after using your Card to book prepaid hotels or vacation rentals through Delta Stays on delta.com."
         },
         {
           "id": "delta-reserve-medallion-boost",
@@ -1508,7 +1748,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive $2,500 MQD Headstart each Medallion Qualification Year and earn $1 MQD for each $10 in eligible card purchases"
+          "description": "Get $2,500 MQD Headstart each Medallion Qualification Year and earn $1 MQD for each $10 in eligible card purchases."
         },
         {
           "id": "delta-reserve-hertz-status",
@@ -1516,7 +1756,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hertz President's Circle status after enrollment through Delta and Hertz"
+          "description": "Get Hertz President's Circle status after enrollment through Delta and Hertz."
         }
       ]
     },
@@ -1537,7 +1777,7 @@
           "category": "Dining",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month on eligible purchases at Resy-affiliated restaurants"
+          "description": "Get up to $10 back each month on eligible purchases at Resy-affiliated restaurants."
         },
         {
           "id": "delta-platinum-rideshare",
@@ -1545,7 +1785,7 @@
           "category": "GroundTravel",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month on eligible U.S. rideshare purchases with select providers"
+          "description": "Get up to $10 back each month on eligible U.S. rideshare purchases with select providers."
         },
         {
           "id": "delta-platinum-hotel",
@@ -1553,7 +1793,7 @@
           "category": "Accommodation",
           "amount": 150,
           "resetPeriod": "Yearly",
-          "description": "Annual statement credit of up to $150 after using your Card to book prepaid hotels or vacation rentals through Delta Stays on delta.com"
+          "description": "Get up to $150 back each year after using your Card to book prepaid hotels or vacation rentals through Delta Stays on delta.com."
         },
         {
           "id": "delta-platinum-checked-bag",
@@ -1577,7 +1817,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "delta-platinum-medallion-boost",
@@ -1585,7 +1825,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive $2,500 MQD Headstart each Medallion Qualification Year and earn $1 MQD for each $20 in eligible card purchases"
+          "description": "Get $2,500 MQD Headstart each Medallion Qualification Year and earn $1 MQD for each $20 in eligible card purchases."
         },
         {
           "id": "delta-platinum-hertz-status",
@@ -1593,7 +1833,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hertz Five Star status after enrollment through Delta and Hertz"
+          "description": "Get Hertz Five Star status after enrollment through Delta and Hertz."
         }
       ]
     },
@@ -1614,7 +1854,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Marriott Bonvoy Platinum Elite status"
+          "description": "Get Marriott Bonvoy Platinum Elite status."
         },
         {
           "id": "marriott-brilliant-dining-credit",
@@ -1622,7 +1862,7 @@
           "category": "Dining",
           "amount": 25,
           "resetPeriod": "Monthly",
-          "description": "Up to $25 in statement credits each month for eligible restaurant purchases worldwide"
+          "description": "Get up to $25 back each month for eligible restaurant purchases worldwide."
         },
         {
           "id": "marriott-brilliant-spend-bonus",
@@ -1646,7 +1886,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "marriott-brilliant-elite-nights",
@@ -1654,7 +1894,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive 25 Elite Night Credits each calendar year toward the next level of Marriott Bonvoy elite status"
+          "description": "Get 25 Elite Night Credits each calendar year toward the next level of Marriott Bonvoy elite status."
         }
       ]
     },
@@ -1675,7 +1915,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary World of Hyatt Discoverist elite status"
+          "description": "Get World of Hyatt Discoverist elite status."
         },
         {
           "id": "hyatt-tier-credits",
@@ -1690,14 +1930,14 @@
           "name": "DoorDash DashPass & Credit",
           "category": "Shopping",
           "amount": 10,
-          "resetPeriod": "Quarterly",
+          "resetPeriod": "Monthly",
           "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
           },
-          "description": "Complimentary DoorDash DashPass membership for one year, plus up to $10 off quarterly on eligible non-restaurant DoorDash orders through December 31, 2027"
+          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
         }
       ]
     },
@@ -1710,7 +1950,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary World of Hyatt Discoverist elite status for cardholder and up to 5 designated employees. Discoverist status for designated employees will remain in effect for the remainder of the calendar year in which the benefit is given plus the next 14 months"
+          "description": "Get World of Hyatt Discoverist status for the cardholder and up to five designated employees. Employee status lasts through the calendar year it is granted and the following 14 months."
         },
         {
           "id": "hyatt-business-tier-credits",
@@ -1727,7 +1967,7 @@
           "amount": 100,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Spend $50 or more at any Hyatt property and earn $50 statement credits up to two times each anniversary year"
+          "description": "Spend $50 or more at any Hyatt property and get $50 back up to two times each anniversary year."
         },
         {
           "id": "hyatt-business-employee-bonus",
@@ -1742,14 +1982,14 @@
           "name": "DoorDash DashPass & Credit",
           "category": "Shopping",
           "amount": 10,
-          "resetPeriod": "Quarterly",
+          "resetPeriod": "Monthly",
           "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card"
           },
-          "description": "Complimentary DoorDash DashPass membership for one year, plus up to $10 off quarterly on eligible non-restaurant DoorDash orders through December 31, 2027"
+          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
         }
       ]
     },
@@ -1762,7 +2002,7 @@
           "category": "Accommodation",
           "amount": -100,
           "resetPeriod": "Anniversary",
-          "description": "Free night award certificate each year after card anniversary (valid at IHG properties up to 40,000 points)"
+          "description": "Free night award each year after card anniversary, valid at IHG properties up to 50,000 points. Points may be added to redeem above the 50,000-point cap"
         },
         {
           "id": "ihg-premier-united-travelbank",
@@ -1770,15 +2010,18 @@
           "category": "AirTravel",
           "amount": 25,
           "resetPeriod": "Semi-Annual",
-          "description": "$25 in United TravelBank Cash deposited around January 7 each year, valid through July 15; another $25 deposited around July 8 each year, valid through January 15. One-time registration is required"
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+          },
+          "description": "Get $25 in United TravelBank Cash around January 5, valid through July 15, and another $25 around July 5, valid through January 15 of the following year. One-time registration required."
         },
         {
-          "id": "ihg-premier-platinum-status",
-          "name": "IHG One Rewards Platinum Elite Status",
+          "id": "ihg-premier-gold-status",
+          "name": "IHG One Rewards Gold Elite Status",
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Automatic IHG One Rewards Platinum Elite status"
+          "description": "Automatic IHG One Rewards Gold Elite status while the card account remains open and in good standing"
         },
         {
           "id": "ihg-premier-fourth-night-free",
@@ -1786,7 +2029,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Receive a fourth reward night free when you redeem points for any stay of four or more consecutive nights"
+          "description": "Get a fourth reward night free when you redeem points for any stay of four or more consecutive nights."
         },
         {
           "id": "ihg-premier-global-entry",
@@ -1794,15 +2037,110 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         },
         {
-          "id": "ihg-premier-spend-credit",
-          "name": "$100 Statement Credit and 10,000 Bonus Points",
-          "category": "Rewards",
+          "id": "ihg-premier-food-beverage",
+          "name": "IHG Food and Beverage Reward",
+          "category": "Dining",
+          "amount": 25,
+          "resetPeriod": "Quarterly",
+          "description": "One $25 food and beverage reward voucher each calendar quarter for eligible charges at participating IHG hotels, up to $100 each calendar year"
+        },
+        {
+          "id": "ihg-premier-airline",
+          "name": "Airline Statement Credit",
+          "category": "AirTravel",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Earn a $100 statement credit and 10,000 bonus points after spending $20,000 each calendar year"
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+          },
+          "description": "Get $100 back after spending at least $250 on flights purchased directly from airlines during the calendar year."
+        },
+        {
+          "id": "ihg-premier-instacart",
+          "name": "Instacart Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 3,
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+          },
+          "description": "Get a $10 Instacart credit each month, up to $120 per calendar year, plus three months of Instacart+. An active eligible Instacart+ membership is required, and it renews at the current rate unless canceled."
+        },
+        {
+          "id": "ihg-premier-doordash",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+          },
+          "description": "$10 off one non-restaurant DoorDash order each month if DashPass was first activated from September 1, 2026, through December 31, 2027, or each quarter if first activated from February 1, 2025, through August 31, 2026. Active Chase DashPass required."
+        },
+        {
+          "id": "ihg-premier-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier"
+          },
+          "description": "One complimentary year of DashPass after activation. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "ihg-premier-elite-nights",
+          "name": "15 Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 15 IHG Elite Night Credits at account opening and at the start of each calendar year."
+        },
+        {
+          "id": "ihg-premier-spend-elite-nights",
+          "name": "Spend-Based Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn 2 Elite Night Credits for every $5,000 spent, plus 5 additional Elite Night Credits after spending $15,000 in a calendar year"
+        },
+        {
+          "id": "ihg-premier-spend-status",
+          "name": "Spend-Based Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn Platinum Elite status after $15,000 in calendar-year spending or Diamond Elite status after $40,000"
+        },
+        {
+          "id": "ihg-premier-spend-points",
+          "name": "Annual Spend Bonus Points",
+          "category": "Rewards",
+          "amount": -75,
+          "resetPeriod": "Yearly",
+          "description": "Earn 15,000 bonus IHG points after spending $15,000 in a calendar year"
+        },
+        {
+          "id": "ihg-premier-points-purchase-discount",
+          "name": "IHG Points Purchase Discount",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Save 30% when purchasing IHG One Rewards points with the card"
         }
       ]
     },
@@ -1815,15 +2153,7 @@
           "category": "Accommodation",
           "amount": -100,
           "resetPeriod": "Anniversary",
-          "description": "Free night award certificate each year after card anniversary (valid at IHG properties up to 40,000 points)"
-        },
-        {
-          "id": "ihg-premier-biz-united-travelbank",
-          "name": "United TravelBank Credit",
-          "category": "AirTravel",
-          "amount": 25,
-          "resetPeriod": "Semi-Annual",
-          "description": "$25 in United TravelBank Cash deposited around January 7 each year, valid through July 15; another $25 deposited around July 8 each year, valid through January 15. One-time registration is required"
+          "description": "Free night award each year after card anniversary, valid at IHG properties up to 50,000 points. Points may be added to redeem above the 50,000-point cap"
         },
         {
           "id": "ihg-premier-biz-platinum-status",
@@ -1839,7 +2169,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Receive a fourth reward night free when you redeem points for any stay of four or more consecutive nights"
+          "description": "Get a fourth reward night free when you redeem points for any stay of four or more consecutive nights."
         },
         {
           "id": "ihg-premier-biz-global-entry",
@@ -1847,15 +2177,289 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         },
         {
-          "id": "ihg-premier-biz-spend-credit",
-          "name": "$100 Statement Credit and 10,000 Bonus Points",
-          "category": "Rewards",
+          "id": "ihg-business-expensify",
+          "name": "Expensify Credit",
+          "category": "Business",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Earn a $100 statement credit and 10,000 bonus points after spending $20,000 each calendar year"
+          "description": "Get up to $100 back each calendar year for qualifying purchases made directly with Expensify."
+        },
+        {
+          "id": "ihg-business-food-beverage",
+          "name": "IHG Food and Beverage Reward",
+          "category": "Dining",
+          "amount": 25,
+          "resetPeriod": "Quarterly",
+          "description": "One $25 food and beverage reward voucher each calendar quarter for eligible charges at participating IHG hotels, up to $100 each calendar year"
+        },
+        {
+          "id": "ihg-business-airline",
+          "name": "Airline Statement Credit",
+          "category": "AirTravel",
+          "amount": 100,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+          },
+          "description": "Get $100 back after spending at least $250 on flights purchased directly from airlines during the calendar year."
+        },
+        {
+          "id": "ihg-business-instacart",
+          "name": "Instacart Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 3,
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+          },
+          "description": "Get a $10 Instacart credit each month, up to $120 per calendar year, plus three months of Instacart+. An active eligible Instacart+ membership is required, and it renews at the current rate unless canceled."
+        },
+        {
+          "id": "ihg-business-doordash",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+          },
+          "description": "$10 off one non-restaurant DoorDash order each month if DashPass was first activated from September 1, 2026, through December 31, 2027, or each quarter if first activated from February 1, 2025, through August 31, 2026. Active Chase DashPass required."
+        },
+        {
+          "id": "ihg-business-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+          },
+          "description": "One complimentary year of DashPass after activation. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "ihg-business-elite-nights",
+          "name": "15 Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 15 IHG Elite Night Credits at account opening and at the start of each calendar year."
+        },
+        {
+          "id": "ihg-business-spend-elite-nights",
+          "name": "Spend-Based Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn 2 Elite Night Credits for every $5,000 spent, plus 5 additional Elite Night Credits after spending $25,000 in a calendar year"
+        },
+        {
+          "id": "ihg-business-spend-points",
+          "name": "Annual Spend Bonus Points",
+          "category": "Rewards",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn 20,000 bonus IHG points after spending $25,000 in a calendar year"
+        },
+        {
+          "id": "ihg-business-spend-diamond",
+          "name": "Spend-Based Diamond Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "startDate": "2027-01-01",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business"
+          },
+          "description": "Earn IHG Diamond Elite status after spending $50,000 in a calendar year, valid for the remainder of that year and the following calendar year"
+        },
+        {
+          "id": "ihg-business-spend-free-night",
+          "name": "Additional Free Night",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn an additional free night capped at 50,000 points after spending $60,000 in a calendar year. Points may be added above the cap"
+        },
+        {
+          "id": "ihg-business-points-purchase-discount",
+          "name": "IHG Points Purchase Discount",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Save 30% when purchasing IHG One Rewards points with the card"
+        }
+      ]
+    },
+    {
+      "cardId": "chase-ihg-premier-select",
+      "benefits": [
+        {
+          "id": "ihg-premier-select-free-night",
+          "name": "Anniversary Free Night",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Anniversary",
+          "description": "Annual free night capped at 60,000 points, with points permitted above the cap"
+        },
+        {
+          "id": "ihg-premier-select-spend-free-night",
+          "name": "Additional Free Night",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn an additional 60,000-point free night after spending $40,000 in a calendar year"
+        },
+        {
+          "id": "ihg-premier-select-food-beverage",
+          "name": "IHG Food and Beverage Reward",
+          "category": "Dining",
+          "amount": 75,
+          "resetPeriod": "Quarterly",
+          "description": "One $75 food and beverage reward voucher each quarter at participating IHG hotels, up to $300 yearly"
+        },
+        {
+          "id": "ihg-premier-select-airline",
+          "name": "Airline Statement Credit",
+          "category": "AirTravel",
+          "amount": 200,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 3,
+            "endDate": "2027-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+          },
+          "description": "Get $200 back after spending at least $250 on flights purchased directly from airlines during the calendar year."
+        },
+        {
+          "id": "ihg-premier-select-instacart",
+          "name": "Instacart Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+          },
+          "description": "Get a $10 Instacart credit each month, up to $120 per calendar year, plus three months of Instacart+. An active eligible Instacart+ membership is required, and it renews at the current rate unless canceled."
+        },
+        {
+          "id": "ihg-premier-select-doordash",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+          },
+          "description": "$10 off one non-restaurant DoorDash order each month if DashPass was first activated from September 1, 2026, through December 31, 2027, or each quarter if first activated from February 1, 2025, through August 31, 2026. Active Chase DashPass required."
+        },
+        {
+          "id": "ihg-premier-select-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+          },
+          "description": "One complimentary year of DashPass after activation. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "ihg-premier-select-travelbank",
+          "name": "United TravelBank Credit",
+          "category": "AirTravel",
+          "amount": 25,
+          "resetPeriod": "Semi-Annual",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select"
+          },
+          "description": "Get $25 in United TravelBank Cash around January 5, valid through July 15, and another $25 around July 5, valid through January 15 of the following year. One-time registration required."
+        },
+        {
+          "id": "ihg-premier-select-global-entry",
+          "name": "Global Entry/TSA PreCheck/NEXUS Credit",
+          "category": "AirTravel",
+          "amount": 120,
+          "resetPeriod": "Quadrennially",
+          "description": "Up to $120 every four years for a Global Entry, TSA PreCheck, or NEXUS application fee"
+        },
+        {
+          "id": "ihg-premier-select-platinum",
+          "name": "IHG One Rewards Platinum Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Automatic IHG One Rewards Platinum Elite status"
+        },
+        {
+          "id": "ihg-premier-select-elite-nights",
+          "name": "20 Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 20 Elite Night Credits at account opening and at the start of each calendar year."
+        },
+        {
+          "id": "ihg-premier-select-spend-elite-nights",
+          "name": "Spend-Based Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn 2 Elite Night Credits for every $5,000 spent, plus 5 additional credits after $15,000 of annual spending"
+        },
+        {
+          "id": "ihg-premier-select-fourth-night",
+          "name": "Fourth Night Free",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get every fourth night free on qualifying consecutive reward-night stays."
+        },
+        {
+          "id": "ihg-premier-select-diamond",
+          "name": "Spend-Based Diamond Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn Diamond Elite status after spending $25,000 in a calendar year"
+        },
+        {
+          "id": "ihg-premier-select-spend-points",
+          "name": "Annual Spend Bonus Points",
+          "category": "Rewards",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn 20,000 bonus IHG points after spending $15,000 in a calendar year"
+        },
+        {
+          "id": "ihg-premier-select-points-purchase-discount",
+          "name": "IHG Points Purchase Discount",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Save 30% when purchasing IHG One Rewards points with the card"
         }
       ]
     },
@@ -1880,12 +2484,30 @@
       "cardId": "bilt-obsidian",
       "benefits": [
         {
+          "id": "bilt-obsidian-annual-cash",
+          "name": "Annual Bilt Cash",
+          "category": "Rewards",
+          "amount": 100,
+          "resetPeriod": "Anniversary",
+          "availability": {
+            "startDate": "2027-01-01",
+            "sourceUrl": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+          },
+          "description": "Under the refreshed rewards structure, get $100 in Bilt Cash at each card anniversary, replacing the $100 annual hotel credit. Eligible existing cardholders who retain Flexible Bilt Cash keep the legacy hotel credit instead."
+        },
+        {
           "id": "bilt-obsidian-hotel-credit",
           "name": "Bilt Travel Hotel Credit",
           "category": "Accommodation",
           "amount": 50,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $100 in hotel credits each calendar year, applied as up to $50 on qualifying prepaid hotel bookings through the Bilt Travel Portal from January 1 through June 30 and up to $50 from July 1 through December 31"
+          "availability": {
+            "endDate": "2026-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "replacementExpected": true,
+            "sourceUrl": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+          },
+          "description": "Legacy benefit: get up to $100 back each calendar year on qualifying two-night-or-longer Bilt Travel Portal hotel bookings, split into $50 credits for January–June and July–December. For the refreshed rewards structure, this becomes $100 in annual Bilt Cash at the card anniversary; eligible existing cardholders who retain Flexible Bilt Cash keep the hotel-credit structure."
         }
       ]
     },
@@ -1893,12 +2515,30 @@
       "cardId": "bilt-palladium",
       "benefits": [
         {
+          "id": "bilt-palladium-annual-cash-refreshed",
+          "name": "Annual Bilt Cash",
+          "category": "Rewards",
+          "amount": 600,
+          "resetPeriod": "Anniversary",
+          "availability": {
+            "startDate": "2027-01-01",
+            "sourceUrl": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+          },
+          "description": "Under the refreshed rewards structure, get $600 in Bilt Cash at each card anniversary. This replaces the separate $200 annual Bilt Cash and $400 annual hotel credits. Eligible existing cardholders who retain Flexible Bilt Cash keep the legacy credit structure instead."
+        },
+        {
           "id": "bilt-palladium-cash",
           "name": "Bilt Cash Benefit",
           "category": "Rewards",
           "amount": 200,
-          "resetPeriod": "Yearly",
-          "description": "$200 in Bilt Cash each calendar year, credited on account opening and on January 1 in subsequent years while the account remains open and in good standing. Any balance of Bilt Cash over $100 expires at year-end"
+          "resetPeriod": "Anniversary",
+          "availability": {
+            "endDate": "2026-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "replacementExpected": true,
+            "sourceUrl": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+          },
+          "description": "Legacy benefit: get $200 in Bilt Cash at account opening and at each card anniversary while the account remains open and in good standing. Under the refreshed rewards structure, this combines with the former hotel credit into $600 in Bilt Cash at each card anniversary."
         },
         {
           "id": "bilt-palladium-hotel-credit",
@@ -1906,15 +2546,24 @@
           "category": "Accommodation",
           "amount": 200,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $400 in hotel credits each calendar year, applied as up to $200 on qualifying prepaid hotel bookings through the Bilt Travel Portal from January 1 through June 30 and up to $200 from July 1 through December 31"
+          "availability": {
+            "endDate": "2026-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "replacementExpected": true,
+            "sourceUrl": "https://support.biltrewards.com/hc/en-us/articles/42897766682381-Bilt-Card-2-0-Program-Overview"
+          },
+          "description": "Legacy benefit: get up to $400 back each calendar year on qualifying two-night-or-longer Bilt Travel Portal hotel bookings, split into $200 credits for January–June and July–December. Eligible existing cardholders who retain Flexible Bilt Cash keep this hotel-credit structure."
         },
         {
           "id": "bilt-palladium-priority-pass",
           "name": "Priority Pass Select",
           "category": "AirTravel",
-          "amount": -35,
+          "amount": -469,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass lounge access at 1,300+ airports"
+          "availability": {
+            "sourceUrl": "https://www.bilt.com/card/palladium"
+          },
+          "description": "Get a Priority Pass Select membership, which Bilt values at $469 per year, with access to participating airport lounges worldwide. Authorized users also receive membership; enrollment is required and guest charges may apply."
         }
       ]
     },
@@ -1927,7 +2576,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Up to $120 statement credit when you use the card to apply for Global Entry or TSA PreCheck"
+          "description": "Get up to $120 back when you use the card to apply for Global Entry or TSA PreCheck."
         },
         {
           "id": "venture-rewards-hertz-five-star",
@@ -1935,7 +2584,7 @@
           "category": "GroundTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hertz Five Star status for eligible cardholders"
+          "description": "Get Hertz Five Star status for eligible cardholders."
         },
         {
           "id": "venture-rewards-lifestyle-collection",
@@ -1944,6 +2593,14 @@
           "amount": 0,
           "resetPeriod": "Never",
           "description": "Up to $50 experience credit on eligible Lifestyle Collection hotel and vacation rental bookings through Capital One Travel"
+        },
+        {
+          "id": "venture-rewards-stays-credit",
+          "name": "Travel Stays Credit",
+          "category": "Accommodation",
+          "amount": 100,
+          "resetPeriod": "Anniversary",
+          "description": "Annual $100 stays credit for hotel and vacation rental bookings through Capital One Travel. Renews each year on the card anniversary date with no enrollment needed"
         }
       ]
     },
@@ -1965,7 +2622,7 @@
           "amount": 100,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Receive $50 back as a statement credit on both your first and second prepaid hotel stays purchased directly through United Hotels each anniversary year"
+          "description": "Get $50 back on both your first and second prepaid United Hotels stays each anniversary year."
         },
         {
           "id": "united-explorer-rideshare",
@@ -1973,7 +2630,7 @@
           "category": "GroundTravel",
           "amount": 5,
           "resetPeriod": "Monthly",
-          "description": "Up to $5 back as a statement credit each month on rideshare purchases when enrolled, up to $60 each calendar year"
+          "description": "Get up to $5 back each month on rideshare purchases when enrolled, up to $60 each calendar year."
         },
         {
           "id": "united-explorer-avis-budget",
@@ -1982,7 +2639,7 @@
           "amount": 50,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Receive $25 in United TravelBank cash for your first and second Avis or Budget car rental booked directly through cars.united.com each anniversary year"
+          "description": "Get $25 in United TravelBank cash for your first and second Avis or Budget car rental booked directly through cars.united.com each anniversary year."
         },
         {
           "id": "united-explorer-instacart",
@@ -1992,10 +2649,11 @@
           "resetPeriod": "Monthly",
           "availability": {
             "endDate": "2027-12-31",
+            "activationDeadline": "2027-12-31",
             "endDateMeaning": "lastEligiblePurchaseDate",
             "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer"
           },
-          "description": "Receive a $10 Instacart credit each month, up to $120 total each calendar year. Benefit ends December 31, 2027"
+          "description": "Activate the United Explorer Instacart+ offer by December 31, 2027, to receive three complimentary months, followed by automatic enrollment at 25% off the annual rate unless canceled. While the membership is active, get one $10 Instacart credit each month on a qualifying purchase of at least $10 made directly with one retailer using the card. Benefit ends December 31, 2027."
         },
         {
           "id": "united-explorer-jsx",
@@ -2003,7 +2661,7 @@
           "category": "AirTravel",
           "amount": 100,
           "resetPeriod": "Anniversary",
-          "description": "Up to $100 back as a statement credit each anniversary year on flights purchased directly through JSX"
+          "description": "Get up to $100 back each anniversary year on flights purchased directly through JSX."
         },
         {
           "id": "united-explorer-global-entry",
@@ -2011,7 +2669,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Receive a statement credit of up to $120 every 4 years for a Global Entry, TSA PreCheck, or NEXUS application fee charged to the card"
+          "description": "Get up to $120 back every four years on a Global Entry, TSA PreCheck, or NEXUS application fee paid with the card."
         },
         {
           "id": "united-explorer-united-club-passes",
@@ -2020,7 +2678,7 @@
           "amount": -118,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Two United Club one-time passes after account opening and on each cardmember anniversary"
+          "description": "Two United Club one-time passes after account opening and on each cardholder anniversary."
         },
         {
           "id": "united-explorer-first-checked-bag",
@@ -2028,7 +2686,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and one companion on the same reservation each receive a first standard checked bag free on United-operated flights when eligible requirements are met"
+          "description": "Primary cardholder and one companion on the same reservation each get a first standard checked bag free on United-operated flights when eligible requirements are met."
         },
         {
           "id": "united-explorer-priority-boarding",
@@ -2036,7 +2694,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and companions on the same reservation are invited to board United-operated flights before general boarding"
+          "description": "Primary cardholder and companions on the same reservation are invited to board United-operated flights before general boarding."
         }
       ]
     },
@@ -2049,7 +2707,7 @@
           "category": "Rewards",
           "amount": -75,
           "resetPeriod": "Anniversary",
-          "description": "Receive 7,500 bonus points each account anniversary year"
+          "description": "Get 7,500 bonus points each account anniversary year."
         },
         {
           "id": "southwest-priority-companion-pass-boost",
@@ -2057,7 +2715,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive a boost of 10,000 Companion Pass qualifying points each calendar year"
+          "description": "Get a boost of 10,000 Companion Pass qualifying points each calendar year."
         },
         {
           "id": "southwest-priority-preferred-seat",
@@ -2065,7 +2723,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Select a Preferred or Standard seat at booking at no additional charge, when available, for the primary cardmember and up to 8 additional passengers on the same reservation"
+          "description": "Select a Preferred or Standard seat at booking at no additional charge, when available, for the primary cardholder and up to 8 additional passengers on the same reservation."
         },
         {
           "id": "southwest-priority-extra-legroom",
@@ -2073,7 +2731,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Unlimited upgrades to an Extra Legroom seat within 48 hours prior to departure at no additional charge, when available, for the primary cardmember and up to 8 additional passengers on the same reservation"
+          "description": "Unlimited upgrades to an Extra Legroom seat within 48 hours prior to departure at no additional charge, when available, for the primary cardholder and up to 8 additional passengers on the same reservation."
         },
         {
           "id": "southwest-priority-first-checked-bag",
@@ -2081,7 +2739,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation each receive a first standard checked bag free on eligible Southwest-operated flights"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation each get a first standard checked bag free on eligible Southwest-operated flights."
         },
         {
           "id": "southwest-priority-group-5",
@@ -2089,21 +2747,21 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation board no later than Group 5"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation board no later than Group 5."
         },
         {
           "id": "southwest-priority-dashpass",
           "name": "DoorDash DashPass & Credit",
           "category": "Shopping",
           "amount": 10,
-          "resetPeriod": "Quarterly",
+          "resetPeriod": "Monthly",
           "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://creditcards.chase.com/southwest/priority-credit-card"
           },
-          "description": "Complimentary DashPass membership for 12 months when activated by December 31, 2027, plus up to $10 off quarterly on eligible non-restaurant DoorDash orders"
+          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
         },
         {
           "id": "southwest-priority-instacart",
@@ -2111,7 +2769,7 @@
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $120 in Instacart credits annually, applied as a $10 monthly Instacart credit, plus 3 months of complimentary Instacart+"
+          "description": "Get a $10 Instacart credit each month, up to $120 annually, plus three months of Instacart+."
         }
       ]
     },
@@ -2124,7 +2782,7 @@
           "category": "Rewards",
           "amount": -30,
           "resetPeriod": "Anniversary",
-          "description": "Receive 3,000 bonus points each account anniversary year"
+          "description": "Get 3,000 bonus points each account anniversary year."
         },
         {
           "id": "southwest-plus-companion-pass-boost",
@@ -2132,7 +2790,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive a boost of 10,000 Companion Pass qualifying points each calendar year"
+          "description": "Get a boost of 10,000 Companion Pass qualifying points each calendar year."
         },
         {
           "id": "southwest-plus-flight-discount",
@@ -2140,7 +2798,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Anniversary",
-          "description": "Receive one 10% promo code each account anniversary year for Southwest flights, excluding Basic fares"
+          "description": "Get one 10% promo code each account anniversary year for Southwest flights, excluding Basic fares."
         },
         {
           "id": "southwest-plus-standard-seat",
@@ -2148,7 +2806,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Select a Standard seat within 48 hours prior to departure, when available, for the primary cardmember and up to 8 additional passengers on the same reservation"
+          "description": "Select a Standard seat within 48 hours prior to departure, when available, for the primary cardholder and up to 8 additional passengers on the same reservation."
         },
         {
           "id": "southwest-plus-first-checked-bag",
@@ -2156,7 +2814,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation each receive a first standard checked bag free on eligible Southwest-operated flights"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation each get a first standard checked bag free on eligible Southwest-operated flights."
         },
         {
           "id": "southwest-plus-group-5",
@@ -2164,21 +2822,21 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation board no later than Group 5"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation board no later than Group 5."
         },
         {
           "id": "southwest-plus-dashpass",
           "name": "DoorDash DashPass & Credit",
           "category": "Shopping",
           "amount": 10,
-          "resetPeriod": "Quarterly",
+          "resetPeriod": "Monthly",
           "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://creditcards.chase.com/southwest/plus-credit-card"
           },
-          "description": "Complimentary DashPass membership for 12 months when activated by December 31, 2027, plus up to $10 off quarterly on eligible non-restaurant DoorDash orders"
+          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
         },
         {
           "id": "southwest-plus-instacart",
@@ -2186,7 +2844,7 @@
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $120 in Instacart credits annually, applied as a $10 monthly Instacart credit, plus 3 months of complimentary Instacart+"
+          "description": "Get a $10 Instacart credit each month, up to $120 annually, plus three months of Instacart+."
         }
       ]
     },
@@ -2199,7 +2857,7 @@
           "category": "Rewards",
           "amount": -60,
           "resetPeriod": "Anniversary",
-          "description": "Receive 6,000 bonus points each account anniversary year"
+          "description": "Get 6,000 bonus points each account anniversary year."
         },
         {
           "id": "southwest-premier-companion-pass-boost",
@@ -2207,7 +2865,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive a boost of 10,000 Companion Pass qualifying points each calendar year"
+          "description": "Get a boost of 10,000 Companion Pass qualifying points each calendar year."
         },
         {
           "id": "southwest-premier-preferred-seat",
@@ -2215,7 +2873,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Select a Preferred or Standard seat within 48 hours prior to departure, when available, for the primary cardmember and up to 8 additional passengers on the same reservation"
+          "description": "Select a Preferred or Standard seat within 48 hours prior to departure, when available, for the primary cardholder and up to 8 additional passengers on the same reservation."
         },
         {
           "id": "southwest-premier-first-checked-bag",
@@ -2223,7 +2881,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation each receive a first standard checked bag free on eligible Southwest-operated flights"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation each get a first standard checked bag free on eligible Southwest-operated flights."
         },
         {
           "id": "southwest-premier-group-5",
@@ -2231,21 +2889,21 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Primary cardmember and up to 8 additional passengers on the same reservation board no later than Group 5"
+          "description": "Primary cardholder and up to 8 additional passengers on the same reservation board no later than Group 5."
         },
         {
           "id": "southwest-premier-dashpass",
           "name": "DoorDash DashPass & Credit",
           "category": "Shopping",
           "amount": 10,
-          "resetPeriod": "Quarterly",
+          "resetPeriod": "Monthly",
           "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
             "sourceUrl": "https://creditcards.chase.com/southwest/premier-credit-card"
           },
-          "description": "Complimentary DashPass membership for 12 months when activated by December 31, 2027, plus up to $10 off quarterly on eligible non-restaurant DoorDash orders"
+          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
         },
         {
           "id": "southwest-premier-instacart",
@@ -2253,7 +2911,7 @@
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $120 in Instacart credits annually, applied as a $10 monthly Instacart credit, plus 3 months of complimentary Instacart+"
+          "description": "Get a $10 Instacart credit each month, up to $120 annually, plus three months of Instacart+."
         }
       ]
     },
@@ -2266,7 +2924,7 @@
           "category": "GeneralTravel",
           "amount": 300,
           "resetPeriod": "Anniversary",
-          "description": "Up to $300 in statement credits each anniversary year for eligible travel purchases"
+          "description": "Get up to $300 back each anniversary year for eligible travel purchases."
         },
         {
           "id": "sapphire-reserve-business-chase-hotels",
@@ -2279,7 +2937,7 @@
             "endDateMeaning": "lastEligiblePurchaseDate",
             "sourceUrl": "https://creditcards.chase.com/a1/reservebusiness0626"
           },
-          "description": "Up to $250 in statement credits through December 31, 2026 on eligible prepaid Chase Travel hotel bookings. Two-night minimum required"
+          "description": "Get up to $250 back through December 31, 2026 on eligible prepaid Chase Travel hotel bookings. Two-night minimum required."
         },
         {
           "id": "sapphire-reserve-business-edit-credit",
@@ -2288,7 +2946,7 @@
           "amount": 500,
           "resetPeriod": "Yearly",
           "usageCount": 2,
-          "description": "Up to $500 in automatic statement credits annually for bookings made with The Edit, with a maximum of $250 per transaction. Two-night minimum required"
+          "description": "Get up to $500 back automatically each year for bookings made with The Edit, with a maximum of $250 per transaction. Two-night minimum required."
         },
         {
           "id": "sapphire-reserve-business-lounge",
@@ -2296,7 +2954,7 @@
           "category": "AirTravel",
           "amount": -59,
           "resetPeriod": "Never",
-          "description": "Complimentary access to Chase Sapphire Lounges by The Club and Priority Pass Select lounges worldwide for the primary cardmember and up to two guests"
+          "description": "Get access to Chase Sapphire Lounges by The Club and Priority Pass Select lounges worldwide for the primary cardholder and up to two guests."
         },
         {
           "id": "sapphire-reserve-business-global-entry",
@@ -2304,7 +2962,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         },
         {
           "id": "sapphire-reserve-business-giftcards",
@@ -2312,7 +2970,7 @@
           "category": "Shopping",
           "amount": 50,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $100 per year in statement credits for eligible curated gift card purchases, split as up to $50 January through June and up to $50 July through December"
+          "description": "Get up to $100 back each year for eligible curated gift card purchases, split as up to $50 January through June and up to $50 July through December."
         },
         {
           "id": "sapphire-reserve-business-google-workspace",
@@ -2320,7 +2978,7 @@
           "category": "Business",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Up to $200 in annual statement credits on purchases made directly with Google Workspace"
+          "description": "Get up to $200 back each year on purchases made directly with Google Workspace."
         },
         {
           "id": "sapphire-reserve-business-ziprecruiter",
@@ -2328,7 +2986,7 @@
           "category": "Business",
           "amount": 200,
           "resetPeriod": "Semi-Annual",
-          "description": "Up to $400 in annual statement credits on purchases made directly with ZipRecruiter, split as up to $200 January through June and up to $200 July through December"
+          "description": "Get up to $400 back each year on purchases made directly with ZipRecruiter, split as up to $200 January through June and up to $200 July through December."
         },
         {
           "id": "sapphire-reserve-business-doordash",
@@ -2369,7 +3027,7 @@
           "category": "AirTravel",
           "amount": -59,
           "resetPeriod": "Never",
-          "description": "United Club membership for the primary cardmember, including United Club access for the cardmember and one guest"
+          "description": "United Club membership for the primary cardholder, including United Club access for the cardholder and one guest."
         },
         {
           "id": "united-club-renowned-hotels",
@@ -2377,7 +3035,7 @@
           "category": "Accommodation",
           "amount": 200,
           "resetPeriod": "Anniversary",
-          "description": "Up to $200 back in statement credits each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers"
+          "description": "Get up to $200 back each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers."
         },
         {
           "id": "united-club-rideshare",
@@ -2391,7 +3049,7 @@
               "12": 18
             }
           },
-          "description": "Up to $150 back as statement credits each calendar year on rideshare purchases after yearly opt-in: up to $12 monthly January through November and up to $18 in December"
+          "description": "Get up to $150 back each calendar year on rideshare purchases after yearly opt-in: up to $12 monthly January through November and up to $18 in December."
         },
         {
           "id": "united-club-avis-budget",
@@ -2400,7 +3058,7 @@
           "amount": 100,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Receive $50 in United TravelBank cash, up to $100 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com"
+          "description": "Get $50 in United TravelBank cash, up to $100 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com."
         },
         {
           "id": "united-club-instacart",
@@ -2421,7 +3079,7 @@
           "category": "AirTravel",
           "amount": 200,
           "resetPeriod": "Anniversary",
-          "description": "Up to $200 back as a statement credit each anniversary year when booking JSX flights directly with JSX"
+          "description": "Get up to $200 back each anniversary year when booking JSX flights directly with JSX."
         },
         {
           "id": "united-club-award-discount",
@@ -2438,7 +3096,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive 1,500 Card Bonus Premier qualifying points each year, awarded within 8 weeks of February 1 starting in the calendar year after account opening"
+          "description": "Get 1,500 Card Bonus Premier qualifying points each year, awarded within 8 weeks of February 1 starting in the calendar year after account opening."
         }
       ]
     },
@@ -2451,7 +3109,7 @@
           "category": "AirTravel",
           "amount": -59,
           "resetPeriod": "Never",
-          "description": "United Club membership for the primary business cardmember"
+          "description": "United Club membership for the primary business cardholder."
         },
         {
           "id": "united-club-business-renowned-hotels",
@@ -2459,7 +3117,7 @@
           "category": "Accommodation",
           "amount": 200,
           "resetPeriod": "Anniversary",
-          "description": "Up to $200 back in statement credits each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers"
+          "description": "Get up to $200 back each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers."
         },
         {
           "id": "united-club-business-rideshare",
@@ -2473,7 +3131,7 @@
               "12": 18
             }
           },
-          "description": "Up to $150 back as statement credits each calendar year on rideshare purchases after yearly opt-in: up to $12 monthly January through November and up to $18 in December"
+          "description": "Get up to $150 back each calendar year on rideshare purchases after yearly opt-in: up to $12 monthly January through November and up to $18 in December."
         },
         {
           "id": "united-club-business-avis-budget",
@@ -2482,7 +3140,7 @@
           "amount": 100,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Receive $50 in United TravelBank cash, up to $100 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com"
+          "description": "Get $50 in United TravelBank cash, up to $100 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com."
         },
         {
           "id": "united-club-business-instacart",
@@ -2503,7 +3161,7 @@
           "category": "AirTravel",
           "amount": 200,
           "resetPeriod": "Anniversary",
-          "description": "Up to $200 back as a statement credit each anniversary year when booking JSX flights directly with JSX"
+          "description": "Get up to $200 back each anniversary year when booking JSX flights directly with JSX."
         },
         {
           "id": "united-club-business-farelock",
@@ -2533,7 +3191,7 @@
           "category": "AirTravel",
           "amount": 200,
           "resetPeriod": "Anniversary",
-          "description": "Up to $200 back in statement credits each anniversary year for eligible United purchases"
+          "description": "Get up to $200 back each anniversary year for eligible United purchases."
         },
         {
           "id": "united-quest-award-discount",
@@ -2550,7 +3208,7 @@
           "category": "Accommodation",
           "amount": 150,
           "resetPeriod": "Anniversary",
-          "description": "Up to $150 back in statement credits each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers"
+          "description": "Get up to $150 back each anniversary year on prepaid hotel stays purchased directly through Renowned Hotels and Resorts for United Cardmembers."
         },
         {
           "id": "united-quest-rideshare",
@@ -2564,7 +3222,7 @@
               "12": 12
             }
           },
-          "description": "Up to $100 back as statement credits each calendar year on rideshare purchases after yearly opt-in: up to $8 monthly January through November and up to $12 in December"
+          "description": "Get up to $100 back each calendar year on rideshare purchases after yearly opt-in: up to $8 monthly January through November and up to $12 in December."
         },
         {
           "id": "united-quest-instacart",
@@ -2586,7 +3244,7 @@
           "amount": 80,
           "resetPeriod": "Anniversary",
           "usageCount": 2,
-          "description": "Receive $40 in United TravelBank cash, up to $80 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com"
+          "description": "Get $40 in United TravelBank cash, up to $80 each anniversary year, for the first and second eligible Avis or Budget car rental booked through cars.united.com."
         },
         {
           "id": "united-quest-global-entry",
@@ -2594,7 +3252,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry, TSA PreCheck, or NEXUS application fee"
+          "description": "Get up to $120 back every four years for Global Entry, TSA PreCheck, or NEXUS application fee."
         },
         {
           "id": "united-quest-pqp-boost",
@@ -2602,7 +3260,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive 1,000 Card Bonus Premier qualifying points each year, awarded within 8 weeks of February 1 starting in the calendar year after account opening"
+          "description": "Get 1,000 Card Bonus Premier qualifying points each year, awarded within 8 weeks of February 1 starting in the calendar year after account opening."
         }
       ]
     },
@@ -2615,7 +3273,7 @@
           "category": "AirTravel",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Admirals Club membership for the primary cardmember"
+          "description": "Unlimited Admirals Club and participating partner lounge visits for the primary cardholder, with eligible guests or immediate family."
         },
         {
           "id": "aadvantage-executive-avis-budget",
@@ -2629,17 +3287,9 @@
           "id": "aadvantage-executive-lyft",
           "name": "Lyft Credit",
           "category": "GroundTravel",
-          "amount": 120,
-          "resetPeriod": "Yearly",
-          "description": "Up to $120 in annual Lyft credits after taking qualifying Lyft rides"
-        },
-        {
-          "id": "aadvantage-executive-grubhub",
-          "name": "Grubhub Credit",
-          "category": "Dining",
-          "amount": 10,
+          "amount": 15,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in monthly Grubhub credits, up to $120 each calendar year"
+          "description": "Earn a $15 Lyft credit after completing three eligible Lyft rides in a calendar month, up to $180 each calendar year"
         },
         {
           "id": "aadvantage-executive-global-entry",
@@ -2647,7 +3297,52 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years for a Global Entry or TSA PreCheck application fee."
+        },
+        {
+          "id": "aadvantage-executive-aa-vacations",
+          "name": "American Airlines Vacations Credit",
+          "category": "GeneralTravel",
+          "amount": 250,
+          "resetPeriod": "Semi-Annual",
+          "description": "Get up to $250 back from January through June and again from July through December for eligible American Airlines Vacations packages or experiences, up to $500 each calendar year."
+        },
+        {
+          "id": "aadvantage-executive-inflight-club-credit",
+          "name": "Inflight and Admirals Club Credit",
+          "category": "AirTravel",
+          "amount": 100,
+          "resetPeriod": "Yearly",
+          "description": "Get up to $100 back each calendar year for eligible American Airlines inflight and Admirals Club purchases."
+        },
+        {
+          "id": "aadvantage-executive-omni-status",
+          "name": "Omni Champion Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get Omni Select Guest Champion status after enrollment."
+        },
+        {
+          "id": "aadvantage-executive-omni-free-night",
+          "name": "Omni Free Night Reward",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn one Omni free night each calendar year after completing an eligible stay of two or more consecutive nights booked directly with Omni. Enrollment required"
+        },
+        {
+          "id": "aadvantage-executive-avis-status",
+          "name": "Avis President's Club Status",
+          "category": "GroundTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2028-08-31",
+            "endDateMeaning": "activationDeadline",
+            "sourceUrl": "https://www.citigroup.com/global/news/press-release/2026/american-airlines-citi-elevate-premium-travel-enhanced-citi-aadvantage-executive-world-legend-mastercard"
+          },
+          "description": "Get Avis President's Club status after enrollment."
         }
       ]
     },
@@ -2660,7 +3355,7 @@
           "category": "Shopping",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Up to $100 in annual statement credits with a choice of eligible Splurge Credit merchants"
+          "description": "Get up to $100 back each year with a choice of eligible Splurge Credit merchants."
         },
         {
           "id": "aadvantage-globe-turo",
@@ -2676,7 +3371,7 @@
           "category": "AirTravel",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Up to $100 in annual statement credits for eligible American Airlines inflight purchases"
+          "description": "Get up to $100 back each year for eligible American Airlines inflight purchases."
         },
         {
           "id": "aadvantage-globe-admirals-club-passes",
@@ -2698,7 +3393,7 @@
           "category": "AirTravel",
           "amount": 300,
           "resetPeriod": "Yearly",
-          "description": "Up to $300 in statement credits each calendar year for qualifying airline incidental transactions"
+          "description": "Get up to $300 back each calendar year for qualifying airline incidental transactions."
         },
         {
           "id": "bofa-premium-elite-lifestyle",
@@ -2706,7 +3401,7 @@
           "category": "Entertainment",
           "amount": 150,
           "resetPeriod": "Yearly",
-          "description": "Up to $150 in statement credits each calendar year for eligible lifestyle convenience purchases"
+          "description": "Get up to $150 back each calendar year for eligible lifestyle convenience purchases."
         },
         {
           "id": "bofa-premium-elite-global-entry",
@@ -2714,7 +3409,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $120 every four years for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years for Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "bofa-premium-elite-priority-pass",
@@ -2722,7 +3417,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership"
+          "description": "Get Priority Pass Select membership."
         }
       ]
     },
@@ -2735,7 +3430,7 @@
           "category": "AirTravel",
           "amount": 100,
           "resetPeriod": "Yearly",
-          "description": "Up to $100 in statement credits each calendar year for qualifying airline incidental transactions"
+          "description": "Get up to $100 back each calendar year for qualifying airline incidental transactions."
         },
         {
           "id": "bofa-premium-global-entry",
@@ -2743,7 +3438,7 @@
           "category": "AirTravel",
           "amount": 100,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit up to $100 every four years for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $100 back every four years for Global Entry or TSA PreCheck application fee."
         }
       ]
     },
@@ -2756,7 +3451,7 @@
           "category": "GeneralTravel",
           "amount": 325,
           "resetPeriod": "Yearly",
-          "description": "Up to $325 in annual statement credits for eligible travel and dining purchases"
+          "description": "Get up to $325 back each year for eligible travel and dining purchases."
         },
         {
           "id": "altitude-reserve-priority-pass",
@@ -2765,7 +3460,7 @@
           "amount": -280,
           "resetPeriod": "Yearly",
           "usageCount": 8,
-          "description": "Complimentary Priority Pass Select membership with limited annual lounge visits"
+          "description": "Get Priority Pass Select membership with limited annual lounge visits."
         },
         {
           "id": "altitude-reserve-global-entry",
@@ -2773,7 +3468,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         }
       ]
     },
@@ -2802,7 +3497,7 @@
           "category": "AirTravel",
           "amount": -35,
           "resetPeriod": "Never",
-          "description": "Complimentary Priority Pass Select membership"
+          "description": "Get Priority Pass Select membership."
         },
         {
           "id": "ritz-carlton-global-entry",
@@ -2810,7 +3505,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         }
       ]
     },
@@ -2823,7 +3518,7 @@
           "category": "Accommodation",
           "amount": 60,
           "resetPeriod": "Quarterly",
-          "description": "Up to $60 in statement credits each quarter for eligible purchases made directly with Hilton"
+          "description": "Get up to $60 back each quarter for eligible purchases made directly with Hilton."
         },
         {
           "id": "hilton-business-free-night",
@@ -2839,7 +3534,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Never",
-          "description": "Complimentary Hilton Honors Gold status"
+          "description": "Get Hilton Honors Gold status."
         }
       ]
     },
@@ -2869,7 +3564,7 @@
           "category": "GroundTravel",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month after using the card on U.S. rideshare purchases with select providers"
+          "description": "Get up to $10 back each month after using the card on U.S. rideshare purchases with select providers."
         },
         {
           "id": "delta-reserve-business-resy",
@@ -2877,7 +3572,7 @@
           "category": "Dining",
           "amount": 20,
           "resetPeriod": "Monthly",
-          "description": "Up to $20 in statement credits each month for eligible purchases at U.S. Resy restaurants"
+          "description": "Get up to $20 back each month for eligible purchases at U.S. Resy restaurants."
         },
         {
           "id": "delta-reserve-business-hotel",
@@ -2885,7 +3580,7 @@
           "category": "Accommodation",
           "amount": 250,
           "resetPeriod": "Yearly",
-          "description": "Up to $250 back each calendar year as a statement credit for eligible prepaid Delta Stays bookings"
+          "description": "Get up to $250 back each calendar year on eligible prepaid Delta Stays bookings."
         },
         {
           "id": "delta-reserve-business-global-entry",
@@ -2893,7 +3588,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "delta-reserve-business-medallion-boost",
@@ -2901,7 +3596,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive $2,500 Medallion Qualification Dollars each Medallion Qualification Year"
+          "description": "Get $2,500 Medallion Qualification Dollars each Medallion Qualification Year."
         }
       ]
     },
@@ -2922,7 +3617,7 @@
           "category": "GroundTravel",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month after using the card on U.S. rideshare purchases with select providers"
+          "description": "Get up to $10 back each month after using the card on U.S. rideshare purchases with select providers."
         },
         {
           "id": "delta-platinum-business-resy",
@@ -2930,7 +3625,7 @@
           "category": "Dining",
           "amount": 10,
           "resetPeriod": "Monthly",
-          "description": "Up to $10 in statement credits each month for eligible purchases at U.S. Resy restaurants"
+          "description": "Get up to $10 back each month for eligible purchases at U.S. Resy restaurants."
         },
         {
           "id": "delta-platinum-business-hotel",
@@ -2938,7 +3633,7 @@
           "category": "Accommodation",
           "amount": 200,
           "resetPeriod": "Yearly",
-          "description": "Up to $200 back each calendar year as a statement credit for eligible prepaid Delta Stays bookings"
+          "description": "Get up to $200 back each calendar year on eligible prepaid Delta Stays bookings."
         },
         {
           "id": "delta-platinum-business-global-entry",
@@ -2946,7 +3641,7 @@
           "category": "AirTravel",
           "amount": 120,
           "resetPeriod": "Quadrennially",
-          "description": "Statement credit for Global Entry or TSA PreCheck application fee"
+          "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
           "id": "delta-platinum-business-medallion-boost",
@@ -2954,7 +3649,7 @@
           "category": "Rewards",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive $2,500 Medallion Qualification Dollars each Medallion Qualification Year"
+          "description": "Get $2,500 Medallion Qualification Dollars each Medallion Qualification Year."
         }
       ]
     },
@@ -2967,7 +3662,7 @@
           "category": "AirTravel",
           "amount": 219,
           "resetPeriod": "Yearly",
-          "description": "Up to $219 in statement credits per calendar year for CLEAR+ membership. Enrollment required"
+          "description": "Get up to $219 back per calendar year for CLEAR+ membership. Enrollment required."
         }
       ]
     },
@@ -3001,7 +3696,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status"
+          "description": "Get 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status."
         }
       ]
     },
@@ -3022,7 +3717,7 @@
           "category": "Accommodation",
           "amount": 0,
           "resetPeriod": "Yearly",
-          "description": "Receive 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status"
+          "description": "Get 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status."
         }
       ]
     },
@@ -3036,7 +3731,7 @@
           "amount": 600,
           "resetPeriod": "Yearly",
           "usageCount": 3,
-          "description": "Up to $600 in statement credits each calendar year toward taxes, fees, and carrier charges on British Airways reward flights to London, split across up to three eligible redemptions"
+          "description": "Get up to $600 back each calendar year toward taxes, fees, and carrier charges on British Airways reward flights to London, split across up to three eligible redemptions."
         },
         {
           "id": "british-airways-travel-together-ticket",
@@ -3045,6 +3740,817 @@
           "amount": 0,
           "resetPeriod": "Yearly",
           "description": "Earn a Travel Together Ticket after qualifying annual spend"
+        }
+      ]
+    },
+    {
+      "cardId": "chase-ink-business-preferred",
+      "benefits": [
+        {
+          "id": "ink-preferred-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Business",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
+          },
+          "description": "Get DashPass for at least 12 months when activated by December 31, 2027."
+        },
+        {
+          "id": "ink-preferred-doordash",
+          "name": "DoorDash Grocery and Retail Credit",
+          "category": "Business",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred"
+          },
+          "description": "Up to $10 off one eligible grocery or retail DoorDash order each month while enrolled in the card's Chase DashPass membership"
+        },
+        {
+          "id": "ink-preferred-cell-phone-protection",
+          "name": "Cell Phone Protection",
+          "category": "Insurance",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "usageCount": 3,
+          "description": "Up to $1,000 per covered theft or damage claim, up to three claims per rolling 12 months, with a $100 deductible when the eligible monthly wireless bill is paid with the card"
+        }
+      ]
+    },
+    {
+      "cardId": "amex-delta-gold",
+      "benefits": [
+        {
+          "id": "delta-gold-stays",
+          "name": "Delta Stays Credit",
+          "category": "Accommodation",
+          "amount": 100,
+          "resetPeriod": "Yearly",
+          "description": "Get up to $100 back each calendar year for eligible prepaid hotels or vacation rentals booked through Delta Stays."
+        },
+        {
+          "id": "delta-gold-rideshare",
+          "name": "Rideshare Credit",
+          "category": "GroundTravel",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "description": "Get up to $10 back monthly on eligible U.S. rideshare purchases after the first card renewal; enrollment required."
+        },
+        {
+          "id": "delta-gold-flight-credit",
+          "name": "Delta Flight Credit",
+          "category": "AirTravel",
+          "amount": 200,
+          "resetPeriod": "Yearly",
+          "description": "$200 Delta flight credit after spending $10,000 in a calendar year"
+        },
+        {
+          "id": "delta-gold-checked-bags",
+          "name": "Complimentary Checked Bags",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "First checked bag free on Delta flights worldwide and second checked bag free on eligible domestic Delta flights, subject to the card's reservation requirements"
+        },
+        {
+          "id": "delta-gold-takeoff-15",
+          "name": "TakeOff 15 Award Discount",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Save 15% on the mileage portion of eligible Delta-operated award flights booked through Delta"
+        },
+        {
+          "id": "delta-gold-inflight",
+          "name": "Delta Inflight Savings",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get 20% back on eligible Delta inflight food and beverage purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-aeroplan",
+      "benefits": [
+        {
+          "id": "aeroplan-air-canada-credit",
+          "name": "Air Canada Statement Credit",
+          "category": "AirTravel",
+          "amount": 50,
+          "resetPeriod": "Semi-Annual",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "Get up to $50 back for eligible purchases made directly with Air Canada from January through June and again from July through December, for up to $100 each calendar year."
+        },
+        {
+          "id": "aeroplan-25k-status",
+          "name": "Aeroplan 25K Status",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/elitestatus"
+          },
+          "description": "Automatic Aeroplan 25K Elite Status while the linked card account remains open and in good standing."
+        },
+        {
+          "id": "aeroplan-checked-bags",
+          "name": "Complimentary First Checked Bags",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "First checked bag free for the primary cardholder and up to eight companions on the same reservation when travel originates on an Air Canada, Air Canada Rouge, or Air Canada Express flight."
+        },
+        {
+          "id": "aeroplan-fly15off",
+          "name": "FLY15OFF Award Discount",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "Save 15% on eligible Air Canada-operated award-flight redemptions with the FLY15OFF benefit."
+        },
+        {
+          "id": "aeroplan-global-entry",
+          "name": "Global Entry/TSA PreCheck/NEXUS Credit",
+          "category": "AirTravel",
+          "amount": 120,
+          "resetPeriod": "Quadrennially",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "Up to $120 every four years for a Global Entry, TSA PreCheck, or NEXUS application fee."
+        },
+        {
+          "id": "aeroplan-status-qualifying-credits",
+          "name": "Aeroplan Status Qualifying Credits",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/elitestatus"
+          },
+          "description": "Get 5,000 Status Qualifying Credits annually, plus 10,000 after $25,000 in calendar-year spending and another 10,000 after $50,000, up to 25,000 total SQC annually across Aeroplan credit cards."
+        },
+        {
+          "id": "aeroplan-35k-status",
+          "name": "Spend-Based Aeroplan 35K Status",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/elitestatus"
+          },
+          "description": "Earn Aeroplan 35K Status after $75,000 in calendar-year spending, valid for the remainder of that year and the following year."
+        },
+        {
+          "id": "aeroplan-monthly-spend-points",
+          "name": "Monthly Spend Bonus Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2026-12-31",
+            "endDateMeaning": "lastEligiblePurchaseDate",
+            "sourceUrl": "https://creditcards.chase.com/aircanada"
+          },
+          "description": "Earn 500 bonus points for each $2,000 spent in a calendar month, up to 1,500 points monthly, through December 31, 2026"
+        },
+        {
+          "id": "aeroplan-transfer-bonus",
+          "name": "Ultimate Rewards Transfer Bonus",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "endDate": "2026-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/aircanada"
+          },
+          "description": "Get a 10% bonus when transferring at least 50,000 Ultimate Rewards points to Aeroplan in one transaction, up to 25,000 bonus points annually, through December 31, 2026."
+        },
+        {
+          "id": "aeroplan-priority-rewards",
+          "name": "Spend-Based Priority Rewards",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "Earn an Aeroplan Priority Reward after $100,000, $250,000, $500,000, and $750,000 in calendar-year spending, up to four annually. Each voucher provides 50% off the base-fare points for an eligible award and expires one year after issuance."
+        },
+        {
+          "id": "aeroplan-global-plus-one",
+          "name": "Global +1 Companion Benefit",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "After $1,000,000 in calendar-year spending, receive points back for one companion's eligible Aeroplan award itinerary when traveling together."
+        },
+        {
+          "id": "aeroplan-fourth-night-free",
+          "name": "Fourth Hotel Night Free",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "sourceUrl": "https://creditcards.chase.com/aircanada/benefits"
+          },
+          "description": "Get the fourth night free on eligible four-night stays at participating hotels booked entirely with Aeroplan points."
+        },
+        {
+          "id": "aeroplan-fourth-rental-day-free",
+          "name": "Fourth Car Rental Day Free",
+          "category": "GroundTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "startDate": "2027-01-01",
+            "sourceUrl": "https://media.chase.com/news/the-chase-air-canada-aeroplan-credit-card-refresh"
+          },
+          "description": "Starting January 1, 2027, get the fourth day free on eligible four-day car rentals booked entirely with Aeroplan points."
+        }
+      ]
+    },
+    {
+      "cardId": "wells-fargo-autograph-journey",
+      "benefits": [
+        {
+          "id": "autograph-journey-airline-credit",
+          "name": "Airline Statement Credit",
+          "category": "AirTravel",
+          "amount": 50,
+          "resetPeriod": "Yearly",
+          "description": "Get $50 back each year after the first eligible airline purchase of at least $50."
+        },
+        {
+          "id": "autograph-journey-cell-phone-protection",
+          "name": "Cell Phone Protection",
+          "category": "Insurance",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Cell phone protection when the eligible monthly wireless bill is paid with the card, subject to coverage limits and deductible"
+        }
+      ]
+    },
+    {
+      "cardId": "bofa-atmos-ascent",
+      "benefits": [
+        {
+          "id": "atmos-ascent-companion-fare",
+          "name": "Annual Companion Fare",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Anniversary",
+          "description": "$99 Companion Fare plus taxes and fees from $23 after spending at least $6,000 during the prior account anniversary year"
+        },
+        {
+          "id": "atmos-ascent-checked-bag",
+          "name": "Free Checked Bag",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Free checked bag for the cardholder and up to six guests on the same eligible Alaska Airlines or Hawaiian Airlines reservation when the flight is paid for with the card."
+        },
+        {
+          "id": "atmos-ascent-priority-boarding",
+          "name": "Preferred Boarding",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Preferred boarding for the cardholder and up to six guests on the same eligible Alaska Airlines or Hawaiian Airlines reservation when paid for with the card."
+        },
+        {
+          "id": "atmos-ascent-lounge-discount",
+          "name": "Alaska Lounge+ Membership Discount",
+          "category": "AirTravel",
+          "amount": 100,
+          "resetPeriod": "Yearly",
+          "description": "$100 off an annual Alaska Lounge+ Membership purchased with the card"
+        },
+        {
+          "id": "atmos-ascent-inflight",
+          "name": "Inflight Purchase Rebate",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get 20% back on eligible Alaska Airlines and Hawaiian Airlines inflight purchases paid with the card."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-united-business",
+      "benefits": [
+        {
+          "id": "united-business-club-passes",
+          "name": "United Club One-Time Passes",
+          "category": "AirTravel",
+          "amount": -118,
+          "resetPeriod": "Anniversary",
+          "usageCount": 2,
+          "description": "Two United Club one-time passes after account opening and each card anniversary"
+        },
+        {
+          "id": "united-business-travelbank",
+          "name": "United TravelBank Credit",
+          "category": "AirTravel",
+          "amount": 125,
+          "resetPeriod": "Yearly",
+          "description": "$125 in United TravelBank cash after five eligible United flight-related purchases of at least $100 each in a calendar year"
+        },
+        {
+          "id": "united-business-hotels",
+          "name": "United Hotels Credits",
+          "category": "Accommodation",
+          "amount": 50,
+          "resetPeriod": "Yearly",
+          "usageCount": 2,
+          "description": "$50 back on each of the first two eligible prepaid United Hotels stays per account anniversary year"
+        },
+        {
+          "id": "united-business-rideshare",
+          "name": "Rideshare Credits",
+          "category": "GroundTravel",
+          "amount": 8,
+          "resetPeriod": "Monthly",
+          "amountSchedule": {
+            "type": "monthly",
+            "overrides": {
+              "12": 12
+            }
+          },
+          "description": "Up to $8 monthly from January through November and $12 in December on eligible rideshare purchases; enrollment is required each calendar year"
+        },
+        {
+          "id": "united-business-car-rental",
+          "name": "Avis or Budget TravelBank Credits",
+          "category": "GroundTravel",
+          "amount": 25,
+          "resetPeriod": "Anniversary",
+          "usageCount": 2,
+          "description": "$25 in United TravelBank cash for each of the first two eligible Avis or Budget rentals booked through United Cars per account anniversary year"
+        },
+        {
+          "id": "united-business-instacart",
+          "name": "Instacart Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/united/united-business-card"
+          },
+          "description": "Up to $10 in Instacart credits monthly for eligible direct Instacart purchases through December 31, 2027"
+        },
+        {
+          "id": "united-business-jsx",
+          "name": "JSX Credit",
+          "category": "AirTravel",
+          "amount": 100,
+          "resetPeriod": "Anniversary",
+          "description": "Get up to $100 back per account anniversary year for eligible flights purchased directly from JSX."
+        },
+        {
+          "id": "united-business-farelock",
+          "name": "United FareLock Credit",
+          "category": "AirTravel",
+          "amount": 25,
+          "resetPeriod": "Anniversary",
+          "description": "Get up to $25 back per account anniversary year for eligible United FareLock purchases."
+        },
+        {
+          "id": "united-business-checked-bag",
+          "name": "Free First Checked Bag",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "First standard checked bag free for the primary cardholder and one companion on the same eligible United-operated reservation."
+        },
+        {
+          "id": "united-business-award-discount",
+          "name": "United Cardmember Award Pricing",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Save 10% or more when booking eligible United-operated flights with miles"
+        },
+        {
+          "id": "united-business-economy-plus",
+          "name": "Economy Plus Upgrades",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "usageCount": 2,
+          "description": "Earn two eligible continental U.S. Economy Plus upgrades after spending $25,000 in a calendar year"
+        },
+        {
+          "id": "united-business-pqp",
+          "name": "Premier Qualifying Points",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn 1 Premier Qualifying Point per $20 in purchases, up to 4,000 PQP per calendar year"
+        },
+        {
+          "id": "united-business-dual-card-bonus",
+          "name": "Better-Together Anniversary Bonus",
+          "category": "Rewards",
+          "amount": -50,
+          "resetPeriod": "Anniversary",
+          "description": "Get 5,000 bonus miles each card anniversary when also holding an eligible personal Chase United card."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-southwest-performance-business",
+      "benefits": [
+        {
+          "id": "southwest-performance-anniversary-points",
+          "name": "Anniversary Bonus Points",
+          "category": "Rewards",
+          "amount": -90,
+          "resetPeriod": "Anniversary",
+          "description": "Get 9,000 Rapid Rewards points each account anniversary."
+        },
+        {
+          "id": "southwest-performance-preferred-seats",
+          "name": "Preferred Seat Selection",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Select an available Preferred or Standard seat at booking for the cardholder and up to eight additional passengers on the same eligible reservation."
+        },
+        {
+          "id": "southwest-performance-extra-legroom",
+          "name": "Extra Legroom Seat Upgrades",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Unlimited upgrades to an available Extra Legroom seat within 48 hours of departure for the cardholder and up to eight additional passengers on the same eligible reservation."
+        },
+        {
+          "id": "southwest-performance-checked-bag",
+          "name": "Free First Checked Bag",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "First checked bag free for the cardholder and up to eight additional passengers on the same eligible reservation."
+        },
+        {
+          "id": "southwest-performance-global-entry",
+          "name": "Global Entry/TSA PreCheck/NEXUS Credit",
+          "category": "AirTravel",
+          "amount": 120,
+          "resetPeriod": "Quadrennially",
+          "description": "Up to $120 every four years for a Global Entry, TSA PreCheck, or NEXUS application fee"
+        },
+        {
+          "id": "southwest-performance-tqp",
+          "name": "Tier Qualifying Points",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Earn 2,500 tier qualifying points toward A-List status for every $5,000 spent annually"
+        },
+        {
+          "id": "southwest-performance-companion-boost",
+          "name": "Companion Pass Qualifying Boost",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 10,000 Companion Pass qualifying points each calendar year."
+        },
+        {
+          "id": "southwest-performance-inflight",
+          "name": "Inflight Purchase Rebate",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get 25% back on eligible Southwest inflight purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-marriott-bevy",
+      "benefits": [
+        {
+          "id": "marriott-bevy-gold-status",
+          "name": "Marriott Bonvoy Gold Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get Marriott Bonvoy Gold Elite status while the card remains eligible."
+        },
+        {
+          "id": "marriott-bevy-elite-nights",
+          "name": "15 Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status."
+        },
+        {
+          "id": "marriott-bevy-stay-points",
+          "name": "Eligible Stay Bonus Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 1,000 bonus Marriott Bonvoy points per eligible paid stay booked directly with Marriott"
+        },
+        {
+          "id": "marriott-bevy-spend-free-night",
+          "name": "Spend-Based Free Night Award",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn a Free Night Award worth up to 50,000 points after spending $15,000 in a calendar year"
+        }
+      ]
+    },
+    {
+      "cardId": "chase-marriott-bountiful",
+      "benefits": [
+        {
+          "id": "marriott-bountiful-gold-status",
+          "name": "Marriott Bonvoy Gold Elite Status",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get Marriott Bonvoy Gold Elite status while the card remains eligible."
+        },
+        {
+          "id": "marriott-bountiful-elite-nights",
+          "name": "15 Elite Night Credits",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Yearly",
+          "description": "Get 15 Elite Night Credits each calendar year toward Marriott Bonvoy elite status."
+        },
+        {
+          "id": "marriott-bountiful-stay-points",
+          "name": "Eligible Stay Bonus Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 1,000 bonus Marriott Bonvoy points per eligible paid stay"
+        },
+        {
+          "id": "marriott-bountiful-spend-free-night",
+          "name": "Spend-Based Free Night Award",
+          "category": "Accommodation",
+          "amount": -100,
+          "resetPeriod": "Yearly",
+          "description": "Earn a Free Night Award worth up to 50,000 points after spending $15,000 in a calendar year"
+        },
+        {
+          "id": "marriott-bountiful-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Dining",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful"
+          },
+          "description": "Get DashPass for at least 12 months when activated by December 31, 2027."
+        }
+      ]
+    },
+    {
+      "cardId": "bofa-atmos-business",
+      "benefits": [
+        {
+          "id": "atmos-business-companion-fare",
+          "name": "Annual Companion Fare",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Anniversary",
+          "description": "$99 Companion Fare plus taxes and fees from $23 after spending at least $6,000 during the prior account anniversary year"
+        },
+        {
+          "id": "atmos-business-checked-bag",
+          "name": "Free Checked Bag",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Free checked bag for any cardholder and up to six guests on the same eligible Alaska Airlines or Hawaiian Airlines reservation when paid for with the card"
+        },
+        {
+          "id": "atmos-business-priority-boarding",
+          "name": "Preferred Boarding",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Preferred boarding on eligible Alaska Airlines and Hawaiian Airlines flights when paid for with the card"
+        },
+        {
+          "id": "atmos-business-lounge-discount",
+          "name": "Alaska Lounge+ Membership Discount",
+          "category": "AirTravel",
+          "amount": 100,
+          "resetPeriod": "Yearly",
+          "description": "$100 off an annual Alaska Lounge+ Membership purchased with the card"
+        },
+        {
+          "id": "atmos-business-inflight",
+          "name": "Inflight Purchase Rebate",
+          "category": "AirTravel",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Get 20% back on eligible Alaska Airlines and Hawaiian Airlines inflight purchases paid with the card."
+        },
+        {
+          "id": "atmos-business-bofa-bonus",
+          "name": "Bank of America Relationship Points Bonus",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn a 10% bonus on points from card purchases when the company has an eligible Bank of America small-business account; base annual fee is $70 plus $25 per employee card"
+        }
+      ]
+    },
+    {
+      "cardId": "amex-blue-business-plus",
+      "benefits": [
+        {
+          "id": "blue-business-plus-rewards",
+          "name": "2X Membership Rewards Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X Membership Rewards points on the first $50,000 in eligible purchases each calendar year and 1X thereafter; eligible AmexTravel.com purchases also earn 2X without counting toward the cap."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-freedom-unlimited",
+      "benefits": [
+        {
+          "id": "freedom-unlimited-rewards",
+          "name": "Freedom Unlimited Cash Back",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5% cash back on Chase Travel, 3% on dining and drugstores, and 1.5% on all other purchases."
+        },
+        {
+          "id": "freedom-unlimited-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Dining",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2029-12-31",
+            "minimumDurationMonths": 6,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited"
+          },
+          "description": "Get six complimentary months of DashPass when activated by December 31, 2029; the membership automatically renews at the then-current rate unless canceled."
+        },
+        {
+          "id": "freedom-unlimited-trip-cancellation",
+          "name": "Trip Cancellation and Interruption Insurance",
+          "category": "Insurance",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Coverage can reimburse eligible prepaid, nonrefundable passenger fares up to $1,500 per covered traveler and $6,000 per trip for covered cancellations or interruptions."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-freedom-flex",
+      "benefits": [
+        {
+          "id": "freedom-flex-rewards",
+          "name": "Freedom Flex Cash Back",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5% cash back on up to $1,500 in combined activated rotating-category purchases each quarter, 5% on Chase Travel, 3% on dining and drugstores, and 1% elsewhere."
+        },
+        {
+          "id": "freedom-flex-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Dining",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2029-12-31",
+            "minimumDurationMonths": 6,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex"
+          },
+          "description": "Get six complimentary months of DashPass when activated by December 31, 2029; the membership automatically renews at the then-current rate unless canceled."
+        },
+        {
+          "id": "freedom-flex-cell-phone-protection",
+          "name": "Cell Phone Protection",
+          "category": "Insurance",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Receive coverage against eligible theft or damage when the monthly wireless bill is paid with the card, subject to the current Mastercard benefit limits and deductible."
+        }
+      ]
+    },
+    {
+      "cardId": "us-bank-altitude-go",
+      "benefits": [
+        {
+          "id": "altitude-go-rewards",
+          "name": "Altitude Go Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 4X points on the first $2,000 each quarter in dining, takeout, and restaurant delivery; 2X at eligible grocery stores, gas and EV charging stations, and streaming services; and 1X elsewhere."
+        },
+        {
+          "id": "altitude-go-streaming-credit",
+          "name": "Annual Streaming Credit",
+          "category": "Entertainment",
+          "amount": 15,
+          "resetPeriod": "Yearly",
+          "description": "Get a $15 streaming credit after 11 consecutive months of qualifying streaming-service purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-blue-cash-everyday",
+      "benefits": [
+        {
+          "id": "blue-cash-everyday-rewards",
+          "name": "Blue Cash Everyday Rewards",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3% cash back at U.S. supermarkets, at U.S. gas stations, and on U.S. online retail purchases, on up to $6,000 per category per calendar year, then 1%; earn 1% on other eligible purchases."
+        },
+        {
+          "id": "blue-cash-everyday-disney-credit",
+          "name": "Disney Streaming Credit",
+          "category": "Entertainment",
+          "amount": 7,
+          "resetPeriod": "Monthly",
+          "description": "Get up to $7 back each month on eligible subscriptions purchased directly from DisneyPlus.com, Hulu.com, or Stream.ESPN.com after enrollment."
+        }
+      ]
+    },
+    {
+      "cardId": "citi-double-cash",
+      "benefits": [
+        {
+          "id": "citi-double-cash-rewards",
+          "name": "Unlimited 2% Cash Back",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn unlimited 2% cash back on eligible purchases: 1% when you buy and an additional 1% as you pay, with no category enrollment or rewards cap."
+        }
+      ]
+    },
+    {
+      "cardId": "citi-costco-anywhere",
+      "benefits": [
+        {
+          "id": "citi-costco-rewards",
+          "name": "Costco Anywhere Cash Back",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5% cash back on Costco gas; 4% on other eligible gas and EV charging on the first $7,000 in combined annual gas and EV charging purchases, then 1%; 3% on eligible restaurants and travel; 2% at Costco and Costco.com; and 1% elsewhere."
+        }
+      ]
+    },
+    {
+      "cardId": "capital-one-savor",
+      "benefits": [
+        {
+          "id": "capital-one-savor-rewards",
+          "name": "Savor Cash Back",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn unlimited 3% cash back at grocery stores and on dining, entertainment, and popular streaming services; 8% through Capital One Entertainment; 5% on eligible hotels, vacation rentals, rental cars, and activities booked through Capital One Travel; and 1% on other purchases."
         }
       ]
     }
