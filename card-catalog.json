@@ -1,8 +1,7 @@
-
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "minAppVersion": "1.9.2",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "cards": [
     {
       "id": "amex-platinum",
@@ -439,7 +438,7 @@
     },
     {
       "id": "citi-aadvantage-executive",
-      "name": "Citi / AAdvantage Executive World Legend Mastercard",
+      "name": "Citi / AAdvantage Executive World Legend",
       "shortname": "AAdvantage Executive",
       "issuer": "Citi",
       "color": "#1C2B39",
@@ -571,7 +570,7 @@
     },
     {
       "id": "chase-british-airways",
-      "name": "British Airways Visa",
+      "name": "British Airways",
       "shortname": "British Airways",
       "issuer": "Chase",
       "color": "#1E3A5F",
@@ -667,7 +666,7 @@
     },
     {
       "id": "bofa-atmos-business",
-      "name": "Atmos Rewards Visa Signature Business",
+      "name": "Atmos Rewards Business",
       "shortname": "Atmos Business",
       "issuer": "Bank of America",
       "color": "#004B76",
@@ -733,7 +732,7 @@
     },
     {
       "id": "citi-costco-anywhere",
-      "name": "Costco Anywhere Visa by Citi",
+      "name": "Costco Anywhere by Citi",
       "shortname": "Citi Costco",
       "issuer": "Citi",
       "color": "#2F3338",
@@ -748,6 +747,402 @@
       "color": "#C85A24",
       "annualFee": 0,
       "link": "https://www.capitalone.com/credit-cards/savor/"
+    },
+    {
+      "id": "chase-aer-lingus",
+      "name": "Aer Lingus",
+      "shortname": "Aer Lingus",
+      "issuer": "Chase",
+      "color": "#0B6B50",
+      "annualFee": 95,
+      "link": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus"
+    },
+    {
+      "id": "citi-aa-platinum-select",
+      "name": "Citi / AAdvantage Platinum Select World Elite",
+      "shortname": "AAdvantage Platinum Select",
+      "issuer": "Citi",
+      "color": "#123B70",
+      "annualFee": 99,
+      "link": "https://creditcards.aa.com/credit-cards/citi-platinum-card-american-airlines-direct/"
+    },
+    {
+      "id": "amex-hilton-honors",
+      "name": "Hilton Honors",
+      "shortname": "Hilton Honors",
+      "issuer": "American Express",
+      "color": "#2D6C91",
+      "annualFee": 0,
+      "link": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/"
+    },
+    {
+      "id": "chase-iberia",
+      "name": "Iberia",
+      "shortname": "Iberia",
+      "issuer": "Chase",
+      "color": "#C62828",
+      "annualFee": 95,
+      "link": "https://creditcards.chase.com/travel-credit-cards/avios/iberia"
+    },
+    {
+      "id": "barclays-jetblue-plus",
+      "name": "JetBlue Plus",
+      "shortname": "JetBlue Plus",
+      "issuer": "Barclays",
+      "color": "#164A8A",
+      "annualFee": 99,
+      "link": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/"
+    },
+    {
+      "id": "barclays-jetblue-business",
+      "name": "JetBlue Business",
+      "shortname": "JetBlue Business",
+      "issuer": "Barclays",
+      "color": "#164A8A",
+      "annualFee": 99,
+      "link": "https://cards.barclaycardus.com/banking/cards/jetblue-business-card/"
+    },
+    {
+      "id": "barclays-jetblue-premier",
+      "name": "JetBlue Premier",
+      "shortname": "JetBlue Premier",
+      "issuer": "Barclays",
+      "color": "#102F5E",
+      "annualFee": 499,
+      "link": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/"
+    },
+    {
+      "id": "chase-marriott-bold",
+      "name": "Marriott Bonvoy Bold",
+      "shortname": "Marriott Bold",
+      "issuer": "Chase",
+      "color": "#1F2937",
+      "annualFee": 0,
+      "link": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold"
+    },
+    {
+      "id": "barclays-wyndham-earner",
+      "name": "Wyndham Rewards Earner",
+      "shortname": "Wyndham Earner",
+      "issuer": "Barclays",
+      "color": "#1677C8",
+      "annualFee": 0,
+      "link": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-card/"
+    },
+    {
+      "id": "barclays-wyndham-earner-plus",
+      "name": "Wyndham Rewards Earner Plus",
+      "shortname": "Wyndham Earner Plus",
+      "issuer": "Barclays",
+      "color": "#1677C8",
+      "annualFee": 75,
+      "link": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/"
+    },
+    {
+      "id": "barclays-wyndham-earner-business",
+      "name": "Wyndham Rewards Earner Business",
+      "shortname": "Wyndham Earner Business",
+      "issuer": "Barclays",
+      "color": "#145A91",
+      "annualFee": 95,
+      "link": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-business-card/"
+    },
+    {
+      "id": "barclays-wyndham-earner-premier",
+      "name": "Wyndham Rewards Earner Premier",
+      "shortname": "Wyndham Earner Premier",
+      "issuer": "Barclays",
+      "color": "#102F5E",
+      "annualFee": 250,
+      "link": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/"
+    },
+    {
+      "id": "amex-business-green",
+      "name": "American Express Business Green Rewards",
+      "shortname": "Amex Business Green",
+      "issuer": "American Express",
+      "color": "#426B4B",
+      "annualFee": 95,
+      "link": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-green-card-amex/"
+    },
+    {
+      "id": "amex-delta-blue",
+      "name": "Delta SkyMiles Blue",
+      "shortname": "Delta Blue",
+      "issuer": "American Express",
+      "color": "#24609C",
+      "annualFee": 0,
+      "link": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-blue-american-express-card/"
+    },
+    {
+      "id": "amex-delta-gold-business",
+      "name": "Delta SkyMiles Gold Business",
+      "shortname": "Delta Gold Business",
+      "issuer": "American Express",
+      "color": "#C9A227",
+      "annualFee": 150,
+      "link": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-delta-gold-business-credit-card-amex/"
+    },
+    {
+      "id": "amex-platinum-morgan-stanley",
+      "name": "Morgan Stanley Platinum",
+      "shortname": "Morgan Stanley Platinum",
+      "issuer": "American Express",
+      "color": "#B9BDC2",
+      "annualFee": 895,
+      "link": "https://www.americanexpress.com/us/credit-cards/card/platinum-card-exclusive/"
+    },
+    {
+      "id": "amex-platinum-schwab",
+      "name": "Schwab Platinum",
+      "shortname": "Schwab Platinum",
+      "issuer": "American Express",
+      "color": "#B9BDC2",
+      "annualFee": 895,
+      "link": "https://www.schwab.com/credit-cards/platinum-card"
+    },
+    {
+      "id": "bofa-air-france-klm",
+      "name": "Air France KLM",
+      "shortname": "Air France KLM",
+      "issuer": "Bank of America",
+      "color": "#174A7E",
+      "annualFee": 89,
+      "link": "https://www.bankofamerica.com/credit-cards/products/air-france-klm-credit-card/"
+    },
+    {
+      "id": "barclays-emirates-premium",
+      "name": "Emirates Skywards Premium World Elite",
+      "shortname": "Emirates Premium",
+      "issuer": "Barclays",
+      "color": "#8B1E2D",
+      "annualFee": 499,
+      "link": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-premium-world-elite-mastercard/"
+    },
+    {
+      "id": "barclays-emirates-rewards",
+      "name": "Emirates Skywards Rewards World Elite",
+      "shortname": "Emirates Rewards",
+      "issuer": "Barclays",
+      "color": "#B32635",
+      "annualFee": 99,
+      "link": "https://cards.barclaycardus.com/banking/cards/emirates-skywards-rewards-world-elite-mastercard/"
+    },
+    {
+      "id": "barclays-lufthansa",
+      "name": "Lufthansa Miles & More Premier World",
+      "shortname": "Lufthansa Premier",
+      "issuer": "Barclays",
+      "color": "#162B5C",
+      "annualFee": 89,
+      "link": "https://cards.barclaycardus.com/banking/cards/lufthansa-miles-more-world-elite-mastercard/"
+    },
+    {
+      "id": "capital-one-venture-business",
+      "name": "Capital One Venture Business",
+      "shortname": "Venture Business",
+      "issuer": "Capital One",
+      "color": "#124062",
+      "annualFee": 95,
+      "link": "https://www.capitalone.com/small-business/credit-cards/venture/"
+    },
+    {
+      "id": "capital-one-ventureone-business",
+      "name": "Capital One VentureOne Business",
+      "shortname": "VentureOne Business",
+      "issuer": "Capital One",
+      "color": "#124062",
+      "annualFee": 0,
+      "link": "https://www.capitalone.com/small-business/credit-cards/ventureone/"
+    },
+    {
+      "id": "cardless-avianca-lifemiles",
+      "name": "avianca lifemiles",
+      "shortname": "avianca lifemiles",
+      "issuer": "Cardless",
+      "color": "#C8242B",
+      "annualFee": 99,
+      "link": "https://www.aviancacards.com/"
+    },
+    {
+      "id": "cardless-avianca-lifemiles-elite",
+      "name": "avianca lifemiles Elite",
+      "shortname": "avianca lifemiles Elite",
+      "issuer": "Cardless",
+      "color": "#7D1820",
+      "annualFee": 249,
+      "link": "https://www.aviancacards.com/"
+    },
+    {
+      "id": "cardless-qatar-infinite",
+      "name": "Qatar Airways Privilege Club Infinite",
+      "shortname": "Qatar Infinite",
+      "issuer": "Cardless",
+      "color": "#6B1638",
+      "annualFee": 499,
+      "link": "https://www.qatarairways.com/en-us/Privilege-Club/credit-card.html"
+    },
+    {
+      "id": "cardless-qatar-signature",
+      "name": "Qatar Airways Privilege Club Signature",
+      "shortname": "Qatar Signature",
+      "issuer": "Cardless",
+      "color": "#7B2448",
+      "annualFee": 99,
+      "link": "https://www.qatarairways.com/en-us/Privilege-Club/credit-card.html"
+    },
+    {
+      "id": "chase-ink-cash",
+      "name": "Chase Ink Business Cash",
+      "shortname": "Ink Business Cash",
+      "issuer": "Chase",
+      "color": "#1E4D73",
+      "annualFee": 0,
+      "link": "https://creditcards.chase.com/business-credit-cards/ink/cash"
+    },
+    {
+      "id": "chase-ink-unlimited",
+      "name": "Chase Ink Business Unlimited",
+      "shortname": "Ink Business Unlimited",
+      "issuer": "Chase",
+      "color": "#1E4D73",
+      "annualFee": 0,
+      "link": "https://creditcards.chase.com/business-credit-cards/ink/unlimited"
+    },
+    {
+      "id": "chase-southwest-premier-business",
+      "name": "Southwest Rapid Rewards Premier Business",
+      "shortname": "Southwest Premier Business",
+      "issuer": "Chase",
+      "color": "#244FA1",
+      "annualFee": 149,
+      "link": "https://creditcards.chase.com/business-credit-cards/southwest/premier-business"
+    },
+    {
+      "id": "chase-united-gateway",
+      "name": "United Gateway",
+      "shortname": "United Gateway",
+      "issuer": "Chase",
+      "color": "#124B8C",
+      "annualFee": 0,
+      "link": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway"
+    },
+    {
+      "id": "citi-aa-business",
+      "name": "Citi / AAdvantage Business World Elite",
+      "shortname": "AAdvantage Business",
+      "issuer": "Citi",
+      "color": "#123B70",
+      "annualFee": 99,
+      "link": "https://creditcards.aa.com/credit-cards/citi-business-card-american-airlines-direct/"
+    },
+    {
+      "id": "citi-aa-mileup",
+      "name": "American Airlines AAdvantage MileUp",
+      "shortname": "AAdvantage MileUp",
+      "issuer": "Citi",
+      "color": "#3975A8",
+      "annualFee": 0,
+      "link": "https://creditcards.aa.com/credit-cards/citi-mileup-card-american-airlines-direct/"
+    },
+    {
+      "id": "synchrony-cathay-pacific",
+      "name": "Cathay Pacific",
+      "shortname": "Cathay Pacific",
+      "issuer": "Synchrony",
+      "color": "#145C5A",
+      "annualFee": 95,
+      "link": "https://www.cathaypacific.com/cx/en_US/membership/cathay-pacific-credit-card.html"
+    },
+    {
+      "id": "cardless-etihad-premier",
+      "name": "Etihad Guest Premier",
+      "shortname": "Etihad Guest Premier",
+      "issuer": "FNBO",
+      "color": "#7A6544",
+      "annualFee": 499,
+      "link": "https://www.etihad.com/en-us/etihadguest/our-partners/financial/uscard"
+    },
+    {
+      "id": "cardless-etihad",
+      "name": "Etihad Guest",
+      "shortname": "Etihad Guest",
+      "issuer": "FNBO",
+      "color": "#9A8054",
+      "annualFee": 99,
+      "link": "https://www.etihad.com/en-us/etihadguest/our-partners/financial/uscard"
+    },
+    {
+      "id": "fnbo-jal-usa",
+      "name": "Japan Airlines JAL USA",
+      "shortname": "JAL USA",
+      "issuer": "FNBO",
+      "color": "#B62026",
+      "annualFee": 35,
+      "link": "https://www.jal.co.jp/jp/en/jalmile/card/jalusa/"
+    },
+    {
+      "id": "synchrony-virgin-red",
+      "name": "Virgin Red Rewards",
+      "shortname": "Virgin Red Rewards",
+      "issuer": "Synchrony",
+      "color": "#D71920",
+      "annualFee": 99,
+      "link": "https://virginredrewardscard.com/"
+    },
+    {
+      "id": "us-bank-altitude-connect",
+      "name": "U.S. Bank Altitude Connect",
+      "shortname": "Altitude Connect",
+      "issuer": "U.S. Bank",
+      "color": "#174B75",
+      "annualFee": 0,
+      "link": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html"
+    },
+    {
+      "id": "us-bank-business-altitude-connect",
+      "name": "U.S. Bank Business Altitude Connect",
+      "shortname": "Business Altitude Connect",
+      "issuer": "U.S. Bank",
+      "color": "#174B75",
+      "annualFee": 95,
+      "link": "https://www.usbank.com/business-banking/business-credit-cards/business-altitude-connect.html"
+    },
+    {
+      "id": "wells-fargo-choice",
+      "name": "Wells Fargo Choice Privileges",
+      "shortname": "Choice Privileges",
+      "issuer": "Wells Fargo",
+      "color": "#355C81",
+      "annualFee": 0,
+      "link": "https://creditcards.wellsfargo.com/choice-privileges-mastercard-credit-card/"
+    },
+    {
+      "id": "wells-fargo-choice-select",
+      "name": "Wells Fargo Choice Privileges Select",
+      "shortname": "Choice Privileges Select",
+      "issuer": "Wells Fargo",
+      "color": "#203B58",
+      "annualFee": 95,
+      "link": "https://creditcards.wellsfargo.com/choice-privileges-select-mastercard-credit-card/"
+    },
+    {
+      "id": "wells-fargo-premier-autograph",
+      "name": "Wells Fargo Premier Autograph",
+      "shortname": "Premier Autograph",
+      "issuer": "Wells Fargo",
+      "color": "#3D3028",
+      "annualFee": 295,
+      "link": "https://www.wellsfargo.com/credit-cards/premier-autograph/"
+    },
+    {
+      "id": "imprint-turkish-airlines",
+      "name": "Turkish Airlines Miles&Smiles Premier",
+      "shortname": "Miles&Smiles Premier",
+      "issuer": "First Electronic Bank",
+      "color": "#C51A2E",
+      "annualFee": 99,
+      "link": "https://uscards.turkishairlines.com/"
     }
   ],
   "benefits": [
@@ -1022,11 +1417,11 @@
           "description": "Get up to $219 back each calendar year on a CLEAR+ membership paid with the card. The membership automatically renews. Enrollment required."
         },
         {
-            "id": "amex-platinum-business-hotel-collection",
-            "name": "The Hotel Collection Credit",
-            "category": "Accommodation",
-            "amount": 0,
-            "resetPeriod": "Never",
+          "id": "amex-platinum-business-hotel-collection",
+          "name": "The Hotel Collection Credit",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
           "description": "Get a $100 experience credit on qualifying two-night-or-longer Hotel Collection stays booked through Amex Travel."
         },
         {
@@ -1075,11 +1470,11 @@
           "description": "Get up to $50 back every six months on eligible Resy restaurant and gift card purchases. Enrollment required."
         },
         {
-            "id": "amex-gold-hotel-collection",
-            "name": "The Hotel Collection Credit",
-            "category": "Accommodation",
-            "amount": 0,
-            "resetPeriod": "Never",
+          "id": "amex-gold-hotel-collection",
+          "name": "The Hotel Collection Credit",
+          "category": "Accommodation",
+          "amount": 0,
+          "resetPeriod": "Never",
           "description": "Get a $100 credit on each Hotel Collection stay of at least two nights booked through AmexTravel.com."
         },
         {
@@ -1736,11 +2131,11 @@
           "description": "Get up to $120 back every four years on a Global Entry or TSA PreCheck application fee."
         },
         {
-            "id": "delta-reserve-hotel",
-            "name": "Hotel Credit",
-            "category": "Accommodation",
-            "amount": 200,
-            "resetPeriod": "Yearly",
+          "id": "delta-reserve-hotel",
+          "name": "Hotel Credit",
+          "category": "Accommodation",
+          "amount": 200,
+          "resetPeriod": "Yearly",
           "description": "Get up to $200 back each year after using your Card to book prepaid hotels or vacation rentals through Delta Stays on delta.com."
         },
         {
@@ -1928,17 +2323,31 @@
         },
         {
           "id": "hyatt-dashpass",
-          "name": "DoorDash DashPass & Credit",
+          "name": "DoorDash Non-Restaurant Credit",
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "hyatt-complimentary-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card"
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
           },
-          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
         }
       ]
     },
@@ -1980,17 +2389,31 @@
         },
         {
           "id": "hyatt-business-dashpass",
-          "name": "DoorDash DashPass & Credit",
+          "name": "DoorDash Non-Restaurant Credit",
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "hyatt-business-complimentary-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card"
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
           },
-          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
         }
       ]
     },
@@ -2609,6 +3032,34 @@
       "cardId": "chase-united-explorer",
       "benefits": [
         {
+          "id": "united-explorer-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-explorer-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "united-explorer-united-travelbank",
           "name": "United TravelBank Credit",
           "category": "AirTravel",
@@ -2752,17 +3203,31 @@
         },
         {
           "id": "southwest-priority-dashpass",
-          "name": "DoorDash DashPass & Credit",
+          "name": "DoorDash Non-Restaurant Credit",
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "southwest-priority-complimentary-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://creditcards.chase.com/southwest/priority-credit-card"
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
           },
-          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
         },
         {
           "id": "southwest-priority-instacart",
@@ -2827,17 +3292,31 @@
         },
         {
           "id": "southwest-plus-dashpass",
-          "name": "DoorDash DashPass & Credit",
+          "name": "DoorDash Non-Restaurant Credit",
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "southwest-plus-complimentary-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://creditcards.chase.com/southwest/plus-credit-card"
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
           },
-          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
         },
         {
           "id": "southwest-plus-instacart",
@@ -2894,17 +3373,31 @@
         },
         {
           "id": "southwest-premier-dashpass",
-          "name": "DoorDash DashPass & Credit",
+          "name": "DoorDash Non-Restaurant Credit",
           "category": "Shopping",
           "amount": 10,
           "resetPeriod": "Monthly",
           "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "southwest-premier-complimentary-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
             "activationDeadline": "2027-12-31",
             "minimumDurationMonths": 12,
             "endDateMeaning": "activationDependent",
-            "sourceUrl": "https://creditcards.chase.com/southwest/premier-credit-card"
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
           },
-          "description": "Get DashPass for 12 months. The $10 non-restaurant promo is monthly if DashPass was first activated from September 1, 2026, through December 31, 2027, or quarterly if first activated from February 1, 2025, through August 31, 2026."
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
         },
         {
           "id": "southwest-premier-instacart",
@@ -3023,6 +3516,34 @@
       "cardId": "chase-united-club",
       "benefits": [
         {
+          "id": "united-club-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-club-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "united-club-membership",
           "name": "United Club Membership",
           "category": "AirTravel",
@@ -3105,6 +3626,34 @@
       "cardId": "chase-united-club-business",
       "benefits": [
         {
+          "id": "united-club-business-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-club-business-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "united-club-business-membership",
           "name": "United Club Membership",
           "category": "AirTravel",
@@ -3186,6 +3735,34 @@
     {
       "cardId": "chase-united-quest",
       "benefits": [
+        {
+          "id": "united-quest-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-quest-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
         {
           "id": "united-quest-travel-credit",
           "name": "United Travel Credit",
@@ -3705,6 +4282,34 @@
       "cardId": "chase-marriott-boundless",
       "benefits": [
         {
+          "id": "marriott-boundless-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "marriott-boundless-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "marriott-boundless-free-night",
           "name": "Annual Free Night Award",
           "category": "Accommodation",
@@ -3725,6 +4330,34 @@
     {
       "cardId": "chase-british-airways",
       "benefits": [
+        {
+          "id": "british-airways-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "british-airways-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
         {
           "id": "british-airways-reward-flight-credit",
           "name": "Reward Flight Statement Credits",
@@ -3841,6 +4474,34 @@
     {
       "cardId": "chase-aeroplan",
       "benefits": [
+        {
+          "id": "aeroplan-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "aeroplan-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
         {
           "id": "aeroplan-air-canada-credit",
           "name": "Air Canada Statement Credit",
@@ -4061,6 +4722,34 @@
       "cardId": "chase-united-business",
       "benefits": [
         {
+          "id": "united-business-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-business-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "united-business-club-passes",
           "name": "United Club One-Time Passes",
           "category": "AirTravel",
@@ -4185,6 +4874,34 @@
       "cardId": "chase-southwest-performance-business",
       "benefits": [
         {
+          "id": "southwest-performance-business-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "southwest-performance-business-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
           "id": "southwest-performance-anniversary-points",
           "name": "Anniversary Bonus Points",
           "category": "Rewards",
@@ -4290,6 +5007,20 @@
     {
       "cardId": "chase-marriott-bountiful",
       "benefits": [
+        {
+          "id": "marriott-bountiful-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
         {
           "id": "marriott-bountiful-gold-status",
           "name": "Marriott Bonvoy Gold Elite Status",
@@ -4408,6 +5139,20 @@
       "cardId": "chase-freedom-unlimited",
       "benefits": [
         {
+          "id": "freedom-unlimited-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Quarterly",
+          "availability": {
+            "activationDeadline": "2029-12-31",
+            "minimumDurationMonths": 6,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each calendar quarter while enrolled in DashPass and paying with the eligible Freedom card. Unused value does not roll over."
+        },
+        {
           "id": "freedom-unlimited-rewards",
           "name": "Freedom Unlimited Cash Back",
           "category": "Rewards",
@@ -4442,6 +5187,20 @@
     {
       "cardId": "chase-freedom-flex",
       "benefits": [
+        {
+          "id": "freedom-flex-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Quarterly",
+          "availability": {
+            "activationDeadline": "2029-12-31",
+            "minimumDurationMonths": 6,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each calendar quarter while enrolled in DashPass and paying with the eligible Freedom card. Unused value does not roll over."
+        },
         {
           "id": "freedom-flex-rewards",
           "name": "Freedom Flex Cash Back",
@@ -4552,6 +5311,718 @@
           "amount": 0,
           "resetPeriod": "Never",
           "description": "Earn unlimited 3% cash back at grocery stores and on dining, entertainment, and popular streaming services; 8% through Capital One Entertainment; 5% on eligible hotels, vacation rentals, rental cars, and activities booked through Capital One Travel; and 1% on other purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-aer-lingus",
+      "benefits": [
+        {
+          "id": "aer-lingus-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "aer-lingus-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "aer-lingus-earning",
+          "name": "Avios Earning and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Avios with Aer Lingus, British Airways, Iberia and LEVEL; 2X on hotel accommodations purchased directly; and 1X elsewhere. Includes priority boarding, an annual 2,500-Avios bonus, and an Economy Companion Ticket after $30,000 in calendar-year spend."
+        }
+      ]
+    },
+    {
+      "cardId": "citi-aa-platinum-select",
+      "benefits": [
+        {
+          "id": "aa-platinum-select-earning",
+          "name": "AAdvantage Earning and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X AAdvantage miles on eligible American Airlines purchases and at restaurants and gas stations; 1X elsewhere. Includes a first checked bag free and preferred boarding on eligible domestic American itineraries, 25% savings on eligible inflight purchases, and a $125 flight discount after $20,000 in annual spend and renewal."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-hilton-honors",
+      "benefits": [
+        {
+          "id": "hilton-honors-no-fee-earning",
+          "name": "Hilton Honors Points and Silver Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 7X Hilton Honors points at participating Hilton properties; 5X at U.S. restaurants, U.S. supermarkets, and U.S. gas stations; and 3X on other eligible purchases. Includes complimentary Hilton Honors Silver status."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-iberia",
+      "benefits": [
+        {
+          "id": "iberia-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "iberia-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "iberia-earning",
+          "name": "Avios Earning and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Avios with Iberia, British Airways, Aer Lingus and LEVEL; 2X on hotel accommodations purchased directly; and 1X elsewhere. Includes an annual 2,500-Avios bonus, 10% off eligible Iberia flights, and a $1,000 discount voucher after $30,000 in calendar-year spend."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-jetblue-plus",
+      "benefits": [
+        {
+          "id": "jetblue-plus-earning",
+          "name": "TrueBlue Points and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 6X TrueBlue points on eligible JetBlue purchases, 2X at restaurants and eligible grocery stores, and 1X elsewhere. Includes 5,000 anniversary points, first checked bag free for the primary cardmember and up to three companions, 50% inflight savings, and 10% of points back after award travel."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-jetblue-business",
+      "benefits": [
+        {
+          "id": "jetblue-business-earning",
+          "name": "TrueBlue Points and Business Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 6X TrueBlue points on eligible JetBlue purchases, 2X at restaurants and office-supply stores, and 1X elsewhere. Includes 5,000 anniversary points, first checked bag free for the cardmember and up to three companions, 50% inflight savings, and 10% of points back after award travel."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-jetblue-premier",
+      "benefits": [
+        {
+          "id": "jetblue-premier-earning",
+          "name": "TrueBlue Points and Premium Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 6X TrueBlue points on eligible JetBlue purchases, 2X at restaurants and eligible grocery stores, and 1X elsewhere. Includes Mosaic 1 status, lounge access, first checked bag free for the primary cardmember and up to three companions, and 10% of points back after award travel."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-marriott-bold",
+      "benefits": [
+        {
+          "id": "marriott-bold-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "marriott-bold-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "marriott-bold-earning",
+          "name": "Marriott Bonvoy Points and Elite Nights",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Marriott Bonvoy points at participating Marriott properties; 2X on eligible grocery, rideshare, food-delivery, streaming, internet, cable and phone purchases; and 1X elsewhere. Receive 5 Elite Night Credits each calendar year."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-wyndham-earner",
+      "benefits": [
+        {
+          "id": "wyndham-earner-earning",
+          "name": "Wyndham Points and Gold Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X Wyndham Rewards points on eligible Wyndham and gas purchases, 2X at eligible restaurants and grocery stores, and 1X elsewhere. Includes automatic Wyndham Rewards Gold status and a 10% discount on qualifying award nights."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-wyndham-earner-plus",
+      "benefits": [
+        {
+          "id": "wyndham-earner-plus-earning",
+          "name": "Wyndham Points and Platinum Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 6X Wyndham Rewards points on eligible Wyndham and gas purchases, 4X at eligible restaurants and grocery stores, and 1X elsewhere. Includes Platinum status, 7,500 anniversary points, and a 10% discount on qualifying award nights."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-wyndham-earner-business",
+      "benefits": [
+        {
+          "id": "wyndham-earner-business-earning",
+          "name": "Wyndham Points and Diamond Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 8X Wyndham Rewards points on eligible Wyndham and gas purchases, 5X on eligible marketing, advertising and utility purchases, and 1X elsewhere. Includes Diamond status, 15,000 anniversary points, and a 10% discount on qualifying award nights."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-wyndham-earner-premier",
+      "benefits": [
+        {
+          "id": "wyndham-earner-premier-earning",
+          "name": "Wyndham Points and Premier Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn enhanced Wyndham Rewards points on eligible Wyndham, gas, dining and grocery purchases and 1X elsewhere. Includes automatic Diamond status, annual anniversary points, and qualifying award-night discounts; issuer terms govern current category rates and caps."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-business-green",
+      "benefits": [
+        {
+          "id": "business-green-earning",
+          "name": "Membership Rewards Points",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X Membership Rewards points on eligible purchases booked through AmexTravel.com and 1X on other eligible purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-delta-blue",
+      "benefits": [
+        {
+          "id": "delta-blue-earning",
+          "name": "SkyMiles and Inflight Savings",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X miles on eligible Delta purchases and at restaurants worldwide, including U.S. takeout and delivery; earn 1X elsewhere. Receive 20% back as a statement credit on eligible Delta inflight food and beverage purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-delta-gold-business",
+      "benefits": [
+        {
+          "id": "delta-gold-business-earning",
+          "name": "SkyMiles and Business Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X miles on eligible Delta, U.S. shipping, and select U.S. advertising purchases and at restaurants worldwide; 1X elsewhere, with 1.5X in eligible high-spend categories after the annual threshold. Includes first checked bag free, Zone 5 priority boarding, TakeOff 15, and an annual Delta Stays credit."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-platinum-morgan-stanley",
+      "benefits": [
+        {
+          "id": "morgan-stanley-platinum-earning",
+          "name": "Membership Rewards and Platinum Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X Membership Rewards points on eligible flights booked directly with airlines or through American Express Travel, up to $500,000 per calendar year, and on eligible prepaid hotels through American Express Travel; 1X elsewhere. Includes the issuer-listed Platinum travel, lounge, hotel, digital-entertainment, Uber, Resy and airline-fee benefits plus Morgan Stanley-specific account benefits."
+        }
+      ]
+    },
+    {
+      "cardId": "amex-platinum-schwab",
+      "benefits": [
+        {
+          "id": "schwab-platinum-earning",
+          "name": "Membership Rewards and Schwab Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X Membership Rewards points on eligible flights booked directly with airlines or through American Express Travel, up to $500,000 per calendar year, and on eligible prepaid hotels through American Express Travel; 1X elsewhere. Points may be invested in an eligible Schwab account at the issuer's current rate, and qualifying Schwab holdings can earn an annual appreciation bonus."
+        }
+      ]
+    },
+    {
+      "cardId": "bofa-air-france-klm",
+      "benefits": [
+        {
+          "id": "air-france-klm-earning",
+          "name": "Flying Blue Miles and XP",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Flying Blue miles on eligible Air France, KLM and SkyTeam airline purchases and 1.5X on all other purchases. Receive 20 XP each anniversary and additional XP after qualifying annual spend."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-emirates-premium",
+      "benefits": [
+        {
+          "id": "emirates-premium-earning",
+          "name": "Skywards Miles and Gold Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Skywards Miles on eligible Emirates purchases, 2X on eligible travel purchases, and 1X elsewhere. Includes first-year Emirates Skywards Gold status and a path to retain status through qualifying annual spend."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-emirates-rewards",
+      "benefits": [
+        {
+          "id": "emirates-rewards-earning",
+          "name": "Skywards Miles and Silver Status",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Skywards Miles on eligible Emirates purchases, 2X on eligible travel purchases, and 1X elsewhere. Includes first-year Emirates Skywards Silver status and a path to retain status through qualifying annual spend."
+        }
+      ]
+    },
+    {
+      "cardId": "barclays-lufthansa",
+      "benefits": [
+        {
+          "id": "lufthansa-earning",
+          "name": "Miles & More and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X Miles & More miles on eligible tickets purchased directly from participating Miles & More airline partners and 1X elsewhere. Includes an annual companion ticket and two Lufthansa Business Lounge vouchers each account year."
+        }
+      ]
+    },
+    {
+      "cardId": "capital-one-venture-business",
+      "benefits": [
+        {
+          "id": "venture-business-earning",
+          "name": "Unlimited Venture Miles",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn unlimited 2X miles on every purchase and 5X on eligible hotels and rental cars booked through Capital One Business Travel. Miles can transfer to participating airline and hotel partners; includes a credit for Global Entry or TSA PreCheck."
+        }
+      ]
+    },
+    {
+      "cardId": "capital-one-ventureone-business",
+      "benefits": [
+        {
+          "id": "ventureone-business-earning",
+          "name": "Unlimited Venture Miles",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn unlimited 1.25X miles on every purchase and 5X on eligible hotels and rental cars booked through Capital One Business Travel. Miles can transfer to participating airline and hotel partners."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-avianca-lifemiles",
+      "benefits": [
+        {
+          "id": "avianca-lifemiles-earning",
+          "name": "LifeMiles Earning and Star Alliance Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn LifeMiles at the issuer's published bonus rates on eligible Avianca, dining and grocery purchases and 1X elsewhere. Includes issuer-listed Avianca award and travel benefits; current category definitions and caps apply."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-avianca-lifemiles-elite",
+      "benefits": [
+        {
+          "id": "avianca-lifemiles-elite-earning",
+          "name": "Enhanced LifeMiles and Elite Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn enhanced LifeMiles on eligible Avianca, travel, dining and grocery purchases and 1X elsewhere. Includes issuer-listed elite-status, award-rebate and travel benefits; current category definitions, caps and spend thresholds apply."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-qatar-infinite",
+      "benefits": [
+        {
+          "id": "qatar-infinite-earning",
+          "name": "Avios and Privilege Club Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X Avios on eligible Qatar Airways purchases, 3X at restaurants, and 1X elsewhere. Includes Privilege Club Gold status for the first year and issuer-listed status-retention and travel benefits."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-qatar-signature",
+      "benefits": [
+        {
+          "id": "qatar-signature-earning",
+          "name": "Avios and Privilege Club Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 4X Avios on eligible Qatar Airways purchases, 2X at restaurants, and 1X elsewhere. Includes Privilege Club Silver status for the first year and issuer-listed status-retention and travel benefits."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-ink-cash",
+      "benefits": [
+        {
+          "id": "ink-cash-earning",
+          "name": "Ultimate Rewards Earning",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X points on the first $25,000 in combined account-anniversary-year purchases at office-supply stores and on internet, cable and phone services; 2X on the first $25,000 combined at gas stations and restaurants; and 1X elsewhere. Points can be combined with an eligible transferable Ultimate Rewards account."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-ink-unlimited",
+      "benefits": [
+        {
+          "id": "ink-unlimited-earning",
+          "name": "Unlimited Ultimate Rewards Earning",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn unlimited 1.5X points on every purchase. Points can be combined with an eligible transferable Ultimate Rewards account."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-southwest-premier-business",
+      "benefits": [
+        {
+          "id": "southwest-premier-business-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "southwest-premier-business-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "southwest-premier-business-earning",
+          "name": "Rapid Rewards and Business Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Rapid Rewards points on eligible Southwest purchases, 2X on eligible Rapid Rewards hotel and rental-car partners and local transit and commuting, and 1X elsewhere. Includes anniversary points, checked-bag and boarding benefits under current issuer terms."
+        }
+      ]
+    },
+    {
+      "cardId": "chase-united-gateway",
+      "benefits": [
+        {
+          "id": "united-gateway-doordash-credit",
+          "name": "DoorDash Non-Restaurant Credit",
+          "category": "Shopping",
+          "amount": 10,
+          "resetPeriod": "Monthly",
+          "availability": {
+            "startDate": "2026-09-01",
+            "endDate": "2027-12-31",
+            "endDateMeaning": "benefitEndDate",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "$10 off one qualifying non-restaurant DoorDash order each month when DashPass is first activated from September 1, 2026, through December 31, 2027. Active Chase DashPass and payment with the eligible card are required; unused value does not roll over."
+        },
+        {
+          "id": "united-gateway-dashpass",
+          "name": "Complimentary DoorDash DashPass",
+          "category": "Shopping",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "availability": {
+            "activationDeadline": "2027-12-31",
+            "minimumDurationMonths": 12,
+            "endDateMeaning": "activationDependent",
+            "sourceUrl": "https://help.doordash.com/en-us/consumers/article/chase-partnership"
+          },
+          "description": "Get 12 complimentary months of DashPass when activated by December 31, 2027. Membership automatically renews at the then-current monthly rate unless canceled."
+        },
+        {
+          "id": "united-gateway-earning",
+          "name": "MileagePlus Miles and Inflight Savings",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X MileagePlus miles on eligible United purchases, at gas stations, and on local transit and commuting; earn 1X elsewhere. Receive 25% back on eligible United inflight and Club premium-drink purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "citi-aa-business",
+      "benefits": [
+        {
+          "id": "aa-business-earning",
+          "name": "AAdvantage Miles and Business Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X AAdvantage miles on eligible American Airlines, telecommunications, cable and satellite, car-rental and gas-station purchases; 1X elsewhere. Includes first checked bag free, preferred boarding, inflight savings, and an annual domestic companion certificate after qualifying spend."
+        }
+      ]
+    },
+    {
+      "cardId": "citi-aa-mileup",
+      "benefits": [
+        {
+          "id": "aa-mileup-earning",
+          "name": "AAdvantage Miles and Inflight Savings",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 2X AAdvantage miles on eligible American Airlines and grocery-store purchases and 1X elsewhere. Receive 25% savings on eligible American Airlines inflight food and beverage purchases."
+        }
+      ]
+    },
+    {
+      "cardId": "synchrony-cathay-pacific",
+      "benefits": [
+        {
+          "id": "cathay-pacific-earning",
+          "name": "Asia Miles Earning",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn Asia Miles at the issuer's published bonus rates on eligible Cathay Pacific, dining and travel purchases and 1X elsewhere. Includes issuer-listed Cathay membership and travel benefits; current category definitions and caps apply."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-etihad-premier",
+      "benefits": [
+        {
+          "id": "etihad-premier-earning",
+          "name": "Etihad Guest Miles and Premier Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X Etihad Guest miles on Etihad purchases, 3X with partner airlines, 2X on non-U.S. purchases, and 1X on other U.S. purchases. Includes Silver status with a fast track to Gold after a qualifying Etihad purchase, Priority Pass membership, 3,000 anniversary miles for inflight Wi-Fi, and a Global Entry or TSA PreCheck credit."
+        }
+      ]
+    },
+    {
+      "cardId": "cardless-etihad",
+      "benefits": [
+        {
+          "id": "etihad-earning",
+          "name": "Etihad Guest Miles and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Etihad Guest miles on Etihad purchases, 2X with partner airlines and on non-U.S. purchases, and 1X on other U.S. purchases. Earn up to 25,000 Tier Miles annually from card spend and fast track to Silver after a qualifying Etihad purchase."
+        }
+      ]
+    },
+    {
+      "cardId": "fnbo-jal-usa",
+      "benefits": [
+        {
+          "id": "jal-usa-earning",
+          "name": "JAL Mileage Bank Miles",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn JAL Mileage Bank miles on eligible purchases, with enhanced earning available under the card's premium-rewards option. Card fee and earning rate depend on the selected rewards option; issuer terms apply."
+        }
+      ]
+    },
+    {
+      "cardId": "synchrony-virgin-red",
+      "benefits": [
+        {
+          "id": "virgin-red-earning",
+          "name": "Virgin Points and Tier Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Virgin Points with eligible Virgin companies, 2X on eligible dining, grocery, select streaming and transit purchases, and 1X elsewhere. Earn tier points through qualifying spend and an annual companion or upgrade benefit after meeting the issuer's spend requirement."
+        }
+      ]
+    },
+    {
+      "cardId": "us-bank-altitude-connect",
+      "benefits": [
+        {
+          "id": "altitude-connect-earning",
+          "name": "Altitude Points and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 4X points on eligible travel and at gas and EV charging stations on the first $1,000 in combined purchases each quarter; 2X on eligible dining, streaming and grocery purchases; and 1X elsewhere. Includes four annual Priority Pass visits and a Global Entry or TSA PreCheck credit."
+        }
+      ]
+    },
+    {
+      "cardId": "us-bank-business-altitude-connect",
+      "benefits": [
+        {
+          "id": "business-altitude-connect-earning",
+          "name": "Business Altitude Points and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X points on eligible prepaid hotels and rental cars booked through the U.S. Bank travel portal, 4X on eligible travel and at gas and EV charging stations subject to the issuer's gas cap, 2X on dining and select streaming, and 1X elsewhere. Includes issuer-listed annual streaming and travel benefits."
+        }
+      ]
+    },
+    {
+      "cardId": "wells-fargo-choice",
+      "benefits": [
+        {
+          "id": "choice-privileges-earning",
+          "name": "Choice Privileges Points and Elite Nights",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 5X points at participating Choice hotels; 3X at gas stations, grocery and home-improvement stores and on phone-plan services; and 1X elsewhere. Includes 10 elite-night credits each calendar year."
+        }
+      ]
+    },
+    {
+      "cardId": "wells-fargo-choice-select",
+      "benefits": [
+        {
+          "id": "choice-privileges-select-earning",
+          "name": "Choice Privileges Points and Select Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 10X points at participating Choice hotels; 5X at gas stations, grocery and home-improvement stores and on phone-plan services; and 1X elsewhere. Includes 30,000 anniversary points, 20 elite-night credits, and a Global Entry or TSA PreCheck credit."
+        }
+      ]
+    },
+    {
+      "cardId": "wells-fargo-premier-autograph",
+      "benefits": [
+        {
+          "id": "premier-autograph-earning",
+          "name": "Wells Fargo Rewards and Premium Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn Wells Fargo Rewards points at the issuer's published elevated rates on eligible travel and dining purchases and 1X elsewhere. Points can transfer to participating travel partners; includes issuer-listed premium travel credits and protections for eligible Wells Fargo Premier clients."
+        }
+      ]
+    },
+    {
+      "cardId": "imprint-turkish-airlines",
+      "benefits": [
+        {
+          "id": "turkish-airlines-earning",
+          "name": "Miles&Smiles Miles and Travel Benefits",
+          "category": "Rewards",
+          "amount": 0,
+          "resetPeriod": "Never",
+          "description": "Earn 3X Miles on Turkish Airlines flights and purchases; 2X on dining, groceries, entertainment and lodging; and 1X elsewhere. Includes Turkish Airlines lounge access, priority check-in and boarding on flights to and from the U.S., and 125 Status Miles per $500 spent, up to 5,000 per calendar year."
         }
       ]
     }
